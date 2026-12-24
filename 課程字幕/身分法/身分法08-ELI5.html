@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>身分法08 ELI5</title>
+<link rel="stylesheet" href="../_eli5/style.css">
+</head>
+<body data-lesson="身分法08">
+<main>
+
+<header class="lesson-head">
+  <h1>身分法08</h1>
+  <span class="sub">繼承債務清償・遺產分割・扣還與歸扣（§1148-1～§1173）</span>
+</header>
+<p class="lesson-intro">這堂分兩段：前 6 張是<b>還債</b>，後 8 張是<b>分遺產</b>。記一個方向：還錢看 <span class="s">§1148-1</span>，分錢看 <span class="s">§1173</span>。每張都先拿筆算，再點開。</p>
+
+<div class="toolbar">
+  <div class="progress"><span class="txt">懂了 0 / 14</span><div class="bar"><i></i></div></div>
+  <button id="expand-all" type="button">全部展開</button>
+  <button id="collapse-all" type="button">全部收合</button>
+  <button id="reset-done" type="button">清除勾選</button>
+</div>
+
+<!-- 1 -->
+<section class="card" id="c1">
+  <h2><span class="n">1</span>還債的上限：遺產加上兩年內送出去的錢</h2>
+  <div class="scene">
+    <p>甲死亡，遺產 180 萬，欠 A 300 萬。子女乙、丙、丁。1 年前送乙 60 萬出國，3 年前因丁結婚送 120 萬。</p>
+    <p class="q">A 最多可以拿多少？</p>
+  </div>
+  <div class="flow">
+    <div class="b">遺產 180</div>
+    <div class="a lbl"><span class="s">§1148-1</span></div>
+    <div class="b q">加 2 年內送乙的 60</div>
+    <div class="a"></div>
+    <div class="b ok">上限 240 萬</div>
+    <div class="a"></div>
+    <div class="b no">其餘 60 萬可以拒絕</div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>繼承人承受<b>全部</b>債務，但只以所得遺產為限清償（<span class="s">§1148 II</span>）。<span class="s">§1148-1</span> 只看<b>時間</b>，2 年內都算，不管原因。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>3 年前的結婚贈與，還債時<b>不算</b>，要等分遺產才看。多還了不能要回來，因為債務本來就存在。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">身分法08-筆記-01-清償繼承債務之範圍與視為所得遺產§1148§1148-1.md</span></div>
+</section>
+
+<!-- 2 -->
+<section class="card" id="c2">
+  <h2><span class="n">2</span>兩年內拿到錢的人自己負責，還是大家一起負責</h2>
+  <div class="scene">
+    <p>接上題。A 已經拿走遺產 180 萬，還差 60 萬。這 60 萬是當初送給乙的。</p>
+    <p class="q">A 可以向沒拿錢的丙、丁要嗎？</p>
+  </div>
+  <div class="vs">
+    <div class="rule-c"><h4>戴瑀如</h4>限縮 <span class="s">§1153</span>，只有乙負責，誰拿錢誰還</div>
+    <div class="trap-c"><h4>林秀雄</h4>照文義是三人連帶，結果不公平，所以應該刪除 <span class="s">§1148-1</span></div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>考試先寫限縮解釋，再補立法論，兩邊都寫到。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>分遺產的順序也有兩派：一派要先還完債才分，一派沒有先後。先還債，兩派都接受。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">身分法08-筆記-02-視為所得遺產部分之連帶責任爭議§1148-1§1153.md</span></div>
+</section>
+
+<!-- 3 -->
+<section class="card" id="c3">
+  <h2><span class="n">3</span>開了清冊，公告期間不能先還任何人</h2>
+  <div class="scene">
+    <p>甲遺產 50 萬，欠丙 50、丁 50。乙開了清冊，法院公告中。丙先來要，乙馬上還丙 50 萬。後來丁才報明。</p>
+    <p class="q">丁拿不到錢，可以找誰？</p>
+  </div>
+  <div class="fork">
+    <div class="cond" style="grid-row:span 3">應各得 25 萬</div>
+    <div class="out"><span class="tag">丁對乙</span><div class="b ok">請求賠償</div></div>
+    <div class="out"><span class="tag">丁對丙</span><div class="b ok">請求返還 25 萬</div></div>
+    <div class="out"><span class="tag">乙對丙</span><div class="b no">不能要回來</div></div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>三個禁止：公告期間不能清償（<span class="s">§1158</span>）、要按比例（<span class="s">§1159</span>）、還完債才能交付遺贈（<span class="s">§1160</span>）。違反的效果在 <span class="s">§1161</span>。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>比例計算包括<b>報明的</b>和<b>已經知道的</b>。沒報明又不知道的，才只能拿剩下的（<span class="s">§1162</span>）。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">身分法08-筆記-03-開具遺產清冊之清算程序與違反效果§1156至§1162.md</span></div>
+</section>
+
+<!-- 4 -->
+<section class="card" id="c4">
+  <h2><span class="n">4</span>沒開清冊，不知道的債權人也要算進比例</h2>
+  <div class="scene">
+    <p>甲存款 100 萬，欠丙 60、丁 60。乙沒開清冊，不知道有丁，還了丙 60 萬，其餘花掉。一年後丁出現。</p>
+    <p class="q">丁可以要多少？</p>
+  </div>
+  <div class="flow">
+    <div class="b">100×60/120</div>
+    <div class="a"></div>
+    <div class="b q">丁應得 50 萬</div>
+    <div class="a"></div>
+    <div class="b">遺產沒了</div>
+    <div class="a lbl"><span class="s">§1162-2 II</span></div>
+    <div class="b ok">可以執行乙自己的財產</div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>沒開清冊時，<b>全部</b>債權都要按比例（<span class="s">§1162-1</span>）。沒拿到應得部分的人，可以請求這一部分。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>不是要還全部 60 萬，只有應得的 50 萬。乙如果是未成年人，不用拿自己的財產負責。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">身分法08-筆記-04-未開具遺產清冊之比例清償與固有財產責任§1162-1§1162-2.md</span></div>
+</section>
+
+<!-- 5 -->
+<section class="card" id="c5">
+  <h2><span class="n">5</span>藏遺產的人，要還全部的債</h2>
+  <div class="scene">
+    <p>甲留下 30 萬黃金，欠丁 50 萬。乙把黃金藏在自己家。</p>
+    <p class="q">乙還可以說「我只還 30 萬」嗎？</p>
+  </div>
+  <div class="flow">
+    <div class="b">隱匿遺產情節重大</div>
+    <div class="a lbl"><span class="s">§1163</span></div>
+    <div class="b q">不能主張有限責任</div>
+    <div class="a"></div>
+    <div class="b no">要還 50 萬</div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>三種情形喪失有限責任：隱匿遺產、清冊不實記載、為了害債權人處分遺產。只有<b>做的人</b>喪失，其他繼承人不受影響。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>藏完再去拋棄繼承，學說認為拋棄<b>無效</b>。藏<b>遺囑</b>是另一條，會喪失繼承權（<span class="s">§1145</span>）。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">身分法08-筆記-05-無限責任與有限責任之主張§1163§1148.md</span></div>
+</section>
+
+<!-- 6 -->
+<section class="card" id="c6">
+  <h2><span class="n">6</span>拿了錢再拋棄繼承，實務認為那筆錢還是要負責</h2>
+  <div class="scene">
+    <p>甲遺產 180 萬，欠 A 300 萬。1 年前送乙 60 萬。甲死後，乙拋棄繼承。</p>
+    <p class="q">A 還能要那 60 萬嗎？</p>
+  </div>
+  <div class="vs">
+    <div class="rule-c"><h4>高院座談會</h4>甲死亡時就已經算所得遺產，乙在這 60 萬內負責</div>
+    <div class="trap-c"><h4>陳明楷</h4>拋棄溯及既往，乙不是繼承人，不適用</div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p><span class="s">§1148-1</span> 寫的是「繼承人」，拋棄後溯及不是繼承人（<span class="s">§1175</span>），所以有爭議。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>採實務見解時，只能執行<b>那筆財產</b>，不能動乙其他財產。另一條路是撤銷詐害行為（<span class="s">§244</span>）。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">身分法08-筆記-06-拋棄繼承後視為所得遺產之適用§1148-1§1175.md</span></div>
+</section>
+
+<!-- 7 -->
+<section class="card" id="c7">
+  <h2><span class="n">7</span>分割前沒有「我的三分之一」可以賣</h2>
+  <div class="scene">
+    <p>甲留下 A 地，乙、丙、丁繼承，還沒分割。乙把「A 地的三分之一」賣給戊。</p>
+    <p class="q">買賣有效嗎？</p>
+  </div>
+  <div class="flow">
+    <div class="b">公同共有<small>沒有應有部分</small></div>
+    <div class="a lbl"><span class="s">§246 I</span> 但書</div>
+    <div class="b q">等分割後再給</div>
+    <div class="a"></div>
+    <div class="b ok">契約有效</div>
+    <div class="a"></div>
+    <div class="b">乙不分割，戊代位請求</div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>分割前遺產全部是<b>公同共有</b>（<span class="s">§1151</span>）。賣的是「將來分到的部分」，不能的情形可以除去，所以有效。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>應繼分不能拿來賣。互推管理人（<span class="s">§1152</span>）：實務用多數決，林秀雄老師認為要全體同意。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">身分法08-筆記-07-遺產公同共有與分割前之處分§1151§1152.md</span></div>
+</section>
+
+<!-- 8 -->
+<section class="card" id="c8">
+  <h2><span class="n">8</span>約定由一個人還債，債權人沒同意就不算數</h2>
+  <div class="scene">
+    <p>甲欠 A，乙丙丁以遺產 180 萬為限負責。三人約定由乙一個人還。</p>
+    <p class="q">A 可以找丙、丁嗎？</p>
+  </div>
+  <div class="fork">
+    <div class="cond" style="grid-row:span 3">A 有沒有同意</div>
+    <div class="out"><span class="tag">同意</span><div class="b q">只能找乙 180 萬</div></div>
+    <div class="out"><span class="tag">沒同意，5 年內</span><div class="b ok">三人連帶 180 萬</div></div>
+    <div class="out"><span class="tag">沒同意，滿 5 年</span><div class="b q">三人各 60 萬</div></div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>債權人同意，其他人才免除連帶（<span class="s">§1171 I</span>）。分割後滿 5 年，免除的是<b>連帶</b>，不是債務（<span class="s">§1171 II</span>）。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>5 年後 A 還是不受約定拘束。丙、丁還了錢，可以依內部約定向乙要。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">身分法08-筆記-08-繼承債務之分割協議與連帶責任免除§1171.md</span></div>
+</section>
+
+<!-- 9 -->
+<section class="card" id="c9">
+  <h2><span class="n">9</span>沒有保留胎兒的份，分割無效</h2>
+  <div class="scene">
+    <p>甲死亡，太太乙懷孕。兩個成年孩子自己把遺產分掉，沒有留胎兒的份。</p>
+    <p class="q">胎兒怎麼救濟？</p>
+  </div>
+  <div class="fork">
+    <div class="cond">分割無效</div>
+    <div class="out"><span class="tag">重新分割</span><div class="b q">只有<b>母</b>可以代理</div></div>
+    <div class="out"><span class="tag">繼承回復請求</span><div class="b ok">法定代理人都可以，只拿回自己的份</div></div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p><span class="s">§1166</span>。繼承人原則隨時可以請求分割（<span class="s">§1164</span>）；遺囑禁止分割最長 <b>10 年</b>（<span class="s">§1165 II</span>）。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>遺囑寫禁止 20 年，不是無效，是縮短為 10 年。繼承人約定不分割，學者多認為也類推 10 年。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">身分法08-筆記-09-遺產分割自由之限制與胎兒應繼分§1164至§1166.md</span></div>
+</section>
+
+<!-- 10 -->
+<section class="card" id="c10">
+  <h2><span class="n">10</span>分到有問題的房子，其他人要補差額</h2>
+  <div class="scene">
+    <p>乙分到 A 屋（當 800 萬），丙拿現金 800 萬，丁拿股票 800 萬。A 屋其實只值 500 萬，而且丙已經沒錢了。</p>
+    <p class="q">乙可以向丁要多少？</p>
+  </div>
+  <div class="flow">
+    <div class="b">實際 2,100÷3</div>
+    <div class="a"></div>
+    <div class="b">各應得 700</div>
+    <div class="a"></div>
+    <div class="b">丙、丁各補 100</div>
+    <div class="a lbl"><span class="s">§1170</span></div>
+    <div class="b q">丙的 100 由乙丁分擔</div>
+    <div class="a"></div>
+    <div class="b ok">向丁要 150 萬</div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>繼承人之間負和<b>出賣人</b>一樣的擔保責任（<span class="s">§1168</span>）。分到債權，擔保<b>分割時</b>債務人的支付能力（<span class="s">§1169</span>）。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>先減價補差額，補不了才能解除、重新分割。應繼分不同時，要按各自分到的<b>比例</b>分擔。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">身分法08-筆記-10-遺產分割後之擔保責任§1168至§1170.md</span></div>
+</section>
+
+<!-- 11 -->
+<section class="card" id="c11">
+  <h2><span class="n">11</span>答應補償的人不付錢，不能馬上推翻分割</h2>
+  <div class="scene">
+    <p>媽媽留下一間 1,200 萬的房子。協議歸爸爸甲，甲補償三個孩子各 300 萬。甲付了丙、丁，不付戊。</p>
+    <p class="q">戊可以解除協議，重新分房子嗎？</p>
+  </div>
+  <div class="vs">
+    <div class="rule-c"><h4>二審、學者</h4>先對甲的財產執行，拿不到才能解除</div>
+    <div class="trap-c"><h4>最高法院</h4>先請丙、丁依 <span class="s">§1169</span> 負擔保責任，不行才能解除</div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>解除（<span class="s">§254</span>）是<b>最後手段</b>，因為會動到其他人已經分好的部分。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>學者認為 <span class="s">§1169</span> 講的是「被繼承人對第三人的債權」，不是分割時才產生的補償債權。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">身分法08-筆記-11-分割協議補償不履行之救濟§1169§254.md</span></div>
+</section>
+
+<!-- 12 -->
+<section class="card" id="c12">
+  <h2><span class="n">12</span>欠爸爸的錢，分遺產時直接扣</h2>
+  <div class="scene">
+    <p>甲死亡，現金 240 萬。子女乙、丙、丁。乙欠甲 60 萬。</p>
+    <p class="q">各分多少？</p>
+  </div>
+  <div class="flow">
+    <div class="b">240＋60</div>
+    <div class="a"></div>
+    <div class="b q">遺產 300</div>
+    <div class="a"></div>
+    <div class="b">各 100</div>
+    <div class="a lbl"><span class="s">§1172</span></div>
+    <div class="b">乙扣 60</div>
+    <div class="a"></div>
+    <div class="b ok">乙 40、丙 100、丁 100</div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>欠的錢也是遺產（甲對乙的債權），要先<b>加回來</b>，再從乙的份扣。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>最常漏掉加回 60。欠的比應得的多，還要另外返還差額。拋棄繼承的人不能扣，要全部還。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">身分法08-筆記-12-扣還之計算與比例清償爭議§1172.md</span></div>
+</section>
+
+<!-- 13 -->
+<section class="card" id="c13">
+  <h2><span class="n">13</span>一個人把存款領走，還是可以一起算清楚</h2>
+  <div class="scene">
+    <p>甲存款 1,800 萬、股票 100 萬。乙自己領出全部存款：付稅和喪葬費 100，給丙 300，自己留 1,400。</p>
+    <p class="q">乙、丙、丁最後各得多少？</p>
+  </div>
+  <div class="flow">
+    <div class="b">可分 1,800，各 600</div>
+    <div class="a"></div>
+    <div class="b">乙留 600，吐出 800</div>
+    <div class="a lbl">類推 <span class="s">§1172</span></div>
+    <div class="b ok">丙再拿 250＋股票 50</div>
+    <div class="a"></div>
+    <div class="b ok">丁拿 550＋股票 50</div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>乙留著的錢，變成其他繼承人對他的不當得利債權。這是由遺產轉變而來的<b>代償財產</b>，可以一起分割。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>存款是公同共有的債權，領款要全體同意。本題因為丙、丁事後承認才有效。欠的是其他繼承人，不是欠甲，所以是<b>類推</b>。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">身分法08-筆記-13-繼承人擅自提領存款之遺產分割類推§1172.md</span></div>
+</section>
+
+<!-- 14 -->
+<section class="card" id="c14">
+  <h2><span class="n">14</span>結婚拿過的錢，分遺產時少拿一點</h2>
+  <div class="scene">
+    <p>甲死亡，遺產 180 萬。5 年前乙結婚，甲給 60 萬。子女乙、丙、丁。</p>
+    <p class="q">各分多少？</p>
+  </div>
+  <div class="flow">
+    <div class="b">180＋60</div>
+    <div class="a lbl"><span class="s">§1173 I</span></div>
+    <div class="b q">應繼遺產 240</div>
+    <div class="a"></div>
+    <div class="b">各 80</div>
+    <div class="a lbl"><span class="s">§1173 II</span></div>
+    <div class="b">乙扣 60</div>
+    <div class="a"></div>
+    <div class="b ok">乙 20、丙 80、丁 80</div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>只有<b>結婚、分居、營業</b>三種原因要歸扣，不管幾年前。價額看<b>贈與時</b>。甲在贈與時表示不用算，就不歸扣。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>乙不用拿錢出來，只是少分。<span class="s">§1148-1</span> 只看時間，<span class="s">§1173</span> 只看原因，一筆錢可能兩邊都要算。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">身分法08-筆記-14-歸扣之基本計算與贈與事由§1173.md</span></div>
+</section>
+
+</main>
+<script src="../_eli5/app.js"></script>
+</body>
+</html>

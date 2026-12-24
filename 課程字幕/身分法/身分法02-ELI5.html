@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>身分法02 ELI5</title>
+<link rel="stylesheet" href="../_eli5/style.css">
+</head>
+<body data-lesson="身分法02">
+<main>
+
+<header class="lesson-head">
+  <h1>身分法02</h1>
+  <span class="sub">婚姻之撤銷與無效・普通效力・夫妻財產制（§989～§1030-1）</span>
+</header>
+<p class="lesson-intro">接續第 01 堂：先收完<b>得撤銷的事由</b>，比較撤銷、無效、離婚三種結局，再進入婚姻的身分效力與財產效力。後半的剩餘財產分配每張卡都有數字，建議自己先算再點開。</p>
+
+<div class="toolbar">
+  <div class="progress"><span class="txt">懂了 0 / 15</span><div class="bar"><i></i></div></div>
+  <button id="expand-all" type="button">全部展開</button>
+  <button id="collapse-all" type="button">全部收合</button>
+  <button id="reset-done" type="button">清除勾選</button>
+</div>
+
+<!-- 1 -->
+<section class="card" id="c1">
+  <h2><span class="n">1</span>撤銷婚姻先看兩件事：誰能撤、有什麼限制</h2>
+  <div class="scene">
+    <p>監護人甲和受監護人乙結婚，沒有經乙的父母同意，乙很快懷孕。乙的祖母想撤銷這個婚姻，甲說：「都懷孕了，不能撤。」</p>
+    <p class="q">甲說得對嗎？</p>
+  </div>
+  <div class="tree"><ul><li><span>得撤銷的事由</span><ul><li><span>未達婚齡 <span class="s">§989</span>：當事人、法定代理人／已達年齡或懷胎就不能撤</span></li><li class="hit"><span>監護關係 <span class="s">§991</span>：受監護人、最近親屬／1 年內，沒有懷胎限制</span></li><li><span>不能人道 <span class="s">§995</span>：他方／知悉後 3 年內</span></li></ul></li></ul></div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>監護人自己沒有撤銷權。<span class="s">§991</span> 寫「最近親屬」而不是法定代理人，因為法定代理人就是監護人本人。也不寫懷胎的限制，否則監護人只要讓對方懷孕，保護就落空。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>不能人道是指不能為性行為，不是不孕，而且要在<b>結婚時</b>就存在。婚後才發生的，走 <span class="s">§1052 II</span> 裁判離婚。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">身分法02-筆記-01-未達婚齡監護關係與不能人道之撤銷§989§991§995.md</span></div>
+</section>
+
+<!-- 2 -->
+<section class="card" id="c2">
+  <h2><span class="n">2</span>被騙結婚 20 年後才發現，還是可以撤銷</h2>
+  <div class="scene">
+    <p>甲被乙隱瞞病史而結婚，20 年後才知道真相。甲也在 11 年前被騙買了一幅假畫，今天才發現。</p>
+    <p class="q">婚姻和買畫，哪一個還能撤銷？</p>
+  </div>
+  <div class="vs">
+    <div class="rule-c"><h4>婚姻 <span class="s">§997</span></h4>發見後 6 個月內向<b>法院</b>請求，沒有最長期間。第三人詐欺也能撤。撤銷不溯及既往</div>
+    <div class="trap-c"><h4>買畫 <span class="s">§92</span></h4>發見後 1 年內以意思表示撤銷，但最長 10 年，已經過期。撤銷溯及既往</div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>無意識或精神錯亂中結婚，是得撤銷（<span class="s">§996</span>，回復後 6 個月），不是無效。因為共同生活沒有辦法像財產一樣返還，由當事人清醒後自己決定。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>精神錯亂結婚不要反射 <span class="s">§75</span> 無效。<span class="s">§997</span> 的 6 個月過了，也不能改用 <span class="s">§92</span>，因為 <span class="s">§997</span> 是特別規定。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">身分法02-筆記-02-無意識與詐欺脅迫結婚之撤銷及與§92之比較§996§997.md</span></div>
+</section>
+
+<!-- 3 -->
+<section class="card" id="c3">
+  <h2><span class="n">3</span>婚姻無效，還是可以分財產</h2>
+  <div class="scene">
+    <p>甲乙是六親等的表兄妹，結婚同住 5 年後，法院判決婚姻無效。扣除不列入的財產後，甲剩 500 萬，乙剩 200 萬。</p>
+    <p class="q">乙可以請求分財產嗎？</p>
+  </div>
+  <div class="flow">
+    <div class="b">婚姻無效</div>
+    <div class="a lbl"><span class="s">§999-1 I</span> 準用</div>
+    <div class="b"><span class="s">§1058</span></div>
+    <div class="a"></div>
+    <div class="b">(500−200)÷2</div>
+    <div class="a"></div>
+    <div class="b ok">乙得請求 150 萬</div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>無效時，姻親從未發生，子女是非婚生子女，經認領後依 <span class="s">§1069-1</span> 決定親權。財產上仍有損害賠償（<span class="s">§999</span>）、贍養費與財產分配。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>分財產要有共同生活的事實。假結婚後各過各的，沒有一起創造財產，不應分配。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">身分法02-筆記-03-婚姻無效之身分與財產效力§999§999-1§1069-1.md</span></div>
+</section>
+
+<!-- 4 -->
+<section class="card" id="c4">
+  <h2><span class="n">4</span>撤銷不溯及既往，所以孩子仍是婚生子女</h2>
+  <div class="scene">
+    <p>甲乙結婚 3 年生下丙，之後婚姻因詐欺被撤銷。</p>
+    <p class="q">丙變成非婚生子女了嗎？</p>
+  </div>
+  <div class="flow">
+    <div class="b">結婚</div>
+    <div class="a"></div>
+    <div class="b">生下丙</div>
+    <div class="a"></div>
+    <div class="b">撤銷婚姻<small>只向後失效</small></div>
+    <div class="a"></div>
+    <div class="b ok">丙仍是婚生子女</div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>撤銷的效力不溯及既往（<span class="s">§998</span>），前 3 年有效，所以有姻親、有婚生子女。親權、贍養費、財產分配準用離婚的規定（<span class="s">§999-1 II</span>）。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>「婚姻無效，姻親關係消滅」是錯的，無效時從來沒有姻親，<span class="s">§971</span> 只列離婚與撤銷。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">身分法02-筆記-04-婚姻撤銷之效力與離婚無效之比較§998§999-1.md</span></div>
+</section>
+
+<!-- 5 -->
+<section class="card" id="c5">
+  <h2><span class="n">5</span>冠姓要書面約定並登記，住所談不攏由法院決定</h2>
+  <div class="scene">
+    <p>甲乙結婚後，甲的父母要求乙改姓甲的姓，並且搬進甲家。乙都不同意。</p>
+    <p class="q">乙必須照做嗎？</p>
+  </div>
+  <div class="vs">
+    <div class="rule-c"><h4>冠姓 <span class="s">§1000</span></h4>各保有本姓。要冠姓須書面約定並登記，隨時可以回復，同一婚姻存續中一次</div>
+    <div class="trap-c"><h4>住所 <span class="s">§1002</span></h4>共同協議，談不攏聲請法院定。裁定前，以共同戶籍地推定</div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>夫妻的身分效力包括冠姓、同居、住所。忠誠義務沒有明文，但釋字與實務都承認。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>外遇違反忠誠義務沒有爭議，爭議在怎麼求償：有法院不承認配偶權，認為應走離婚加上 <span class="s">§1056</span>，而不是單獨用 <span class="s">§184</span>。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">身分法02-筆記-05-婚姻之身分效力與忠誠義務§1000§1002.md</span></div>
+</section>
+
+<!-- 6 -->
+<section class="card" id="c6">
+  <h2><span class="n">6</span>不能強制對方回家同居，但可以當作離婚事由</h2>
+  <div class="scene">
+    <p>甲的配偶乙過年返回母國後就沒有再回來，也不肯簽離婚協議書。</p>
+    <p class="q">甲可以請法院把乙帶回家嗎？</p>
+  </div>
+  <div class="flow">
+    <div class="b">請求履行同居<small>存證信函或訴訟</small></div>
+    <div class="a lbl">不能強制執行</div>
+    <div class="b q">仍不回來</div>
+    <div class="a"></div>
+    <div class="b ok">惡意遺棄<small><span class="s">§1052 I ⑤</span> 裁判離婚</small></div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>夫妻互負同居義務，有正當理由時除外（<span class="s">§1001</span>），例如服刑、服兵役、留學。這個請求權沒有消滅時效。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p><span class="s">§1001</span> 但書，多數說認為只是<b>拒絕同居的抗辯權</b>。戴東雄老師主張可以當作別居請求權，但現行法沒有配套規定。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">身分法02-筆記-06-同居義務與別居請求權爭議§1001.md</span></div>
+</section>
+
+<!-- 7 -->
+<section class="card" id="c7">
+  <h2><span class="n">7</span>房租對外連帶負責，對內看收入和家事</h2>
+  <div class="scene">
+    <p>甲乙租房子，每月租金 5 萬。兩人各賺 8 萬，家事大多由乙做。房東向甲收了 5 萬。</p>
+    <p class="q">甲可以向乙要回 2 萬 5 嗎？</p>
+  </div>
+  <div class="flow">
+    <div class="b">房東請求 5 萬<small>任一方全額</small></div>
+    <div class="a"></div>
+    <div class="b">甲付 5 萬</div>
+    <div class="a"></div>
+    <div class="b q">內部分擔看經濟能力＋家事</div>
+    <div class="a"></div>
+    <div class="b">乙可能只要分擔 1 萬</div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>家庭生活費用依經濟能力、家事勞動或其他情事分擔，對外負連帶責任（<span class="s">§1003-1</span>）。家事也有價值，做得越多，分擔的錢越少。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>不是當然平均分擔。另外，日常家務夫妻互為代理人（<span class="s">§1003</span>），配偶用你的名義訂羊乳，是有權代理，不是效力未定。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">身分法02-筆記-07-日常家務代理權與家庭生活費用分擔§1003§1003-1.md</span></div>
+</section>
+
+<!-- 8 -->
+<section class="card" id="c8">
+  <h2><span class="n">8</span>沒有約定財產制，就是法定財產制</h2>
+  <div class="scene">
+    <p>甲乙結婚時什麼都沒約定。10 年後兩人簽了書面，改成分別財產制，但沒有登記。</p>
+    <p class="q">分別財產制對甲乙有效嗎？對甲的債權人呢？</p>
+  </div>
+  <div class="fork">
+    <div class="cond">書面但未登記</div>
+    <div class="out"><span class="tag">甲乙之間</span><div class="b ok">有效，訂立時就生效 <span class="s">§1007</span></div></div>
+    <div class="out"><span class="tag">對第三人</span><div class="b no">不能對抗 <span class="s">§1008 I</span></div></div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>結婚前後都可以約定，但只能從民法規定的共同、分別兩種中選一種（<span class="s">§1004</span>），不能自己發明。沒有約定就適用法定財產制（<span class="s">§1005</span>）。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>夫妻財產制登記是向<b>法院</b>辦理，不是戶政機關。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">身分法02-筆記-08-夫妻財產制之種類選擇與登記§1004§1005§1007§1008.md</span></div>
+</section>
+
+<!-- 9 -->
+<section class="card" id="c9">
+  <h2><span class="n">9</span>配偶欠債，債權人不能來分你的財產</h2>
+  <div class="scene">
+    <p>甲生意失敗欠丙 500 萬，自己名下 0 元。乙是甲的配偶，婚後淨財產 400 萬。</p>
+    <p class="q">丙可以代位甲，向乙要 200 萬嗎？</p>
+  </div>
+  <div class="flow">
+    <div class="b">丙聲請改分別財產制<small>舊 <span class="s">§1011</span></small></div>
+    <div class="a"></div>
+    <div class="b">甲取得分配請求權 200 萬</div>
+    <div class="a lbl">代位 <span class="s">§242</span></div>
+    <div class="b">丙向乙請求</div>
+    <div class="a"></div>
+    <div class="b no">101 年後行不通</div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>96 年刪除了請求權的專屬性，出現大量夫債妻償。101 年修法從兩端切斷：刪除 <span class="s">§1009</span>、<span class="s">§1011</span>，債權人不能再改變夫妻的財產制；恢復一身專屬性（<span class="s">§1030-1 IV</span>），不能代位。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>現在能聲請宣告改用分別財產制的，只有夫妻一方（<span class="s">§1010</span>）。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">身分法02-筆記-09-債權人代位請求剩餘財產分配之修法沿革§1009§1011刪除.md</span></div>
+</section>
+
+<!-- 10 -->
+<section class="card" id="c10">
+  <h2><span class="n">10</span>外遇的一方，也可以聲請改用分別財產制</h2>
+  <div class="scene">
+    <p>甲外遇，和乙分居 1 年。甲婚後財產 200 萬，乙 1,000 萬。甲聲請法院改用分別財產制，再向乙請求分配。</p>
+    <p class="q">錯在甲，甲也可以聲請嗎？</p>
+  </div>
+  <div class="flow">
+    <div class="b">分居滿 6 個月</div>
+    <div class="a lbl"><span class="s">§1010 II</span></div>
+    <div class="b ok">夫妻均得聲請</div>
+    <div class="a"></div>
+    <div class="b">法定財產制消滅</div>
+    <div class="a"></div>
+    <div class="b q">請求 400 萬<small>是否公平另外判斷</small></div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p><span class="s">§1010 II</span> 寫「於夫妻均適用之」，沒有要求不可歸責。實務也認為應負責的一方可以請求。這也是不離婚就能先分財產的方法。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>能聲請，不代表一定拿得到 400 萬。法院可以依 <span class="s">§1030-1 II</span> 調整或免除。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">身分法02-筆記-10-宣告改用分別財產制與可歸責之一方§1010.md</span></div>
+</section>
+
+<!-- 11 -->
+<section class="card" id="c11">
+  <h2><span class="n">11</span>婚姻存續中，財產各自所有、債務各自清償</h2>
+  <div class="scene">
+    <p>甲替配偶乙還了 5 萬卡債。甲還想賣掉自己名下的房子，乙說房子是婚後買的，要經過她同意。</p>
+    <p class="q">甲可以要回 5 萬嗎？賣房子要乙同意嗎？</p>
+  </div>
+  <div class="vs">
+    <div class="rule-c"><h4>5 萬可以要回</h4><span class="s">§1023 II</span> 替他方還債，婚姻存續中也得請求償還</div>
+    <div class="trap-c"><h4>賣房不用同意</h4><span class="s">§1017</span>、<span class="s">§1018</span> 各自所有、管理、處分</div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>法定財產制存續中各過各的，只對婚後財產互負報告義務（<span class="s">§1022</span>）。分不清婚前婚後，推定為婚後；分不清是誰的，推定為共有。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>這兩個都是<b>推定</b>，不是視為。婚後財產也不是夫妻共有。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">身分法02-筆記-11-法定財產制關係存續中之權利義務§1017§1018§1022§1023.md</span></div>
+</section>
+
+<!-- 12 -->
+<section class="card" id="c12">
+  <h2><span class="n">12</span>錢少的一方先過世，就沒有人取得分配請求權</h2>
+  <div class="scene">
+    <p>甲婚後財產 800 萬，乙 300 萬。情形一：甲過世。情形二：乙過世，乙的兒子向甲請求 250 萬。</p>
+    <p class="q">哪一種情形請求得到？</p>
+  </div>
+  <div class="fork">
+    <div class="cond">差額 500，一半是 250 萬</div>
+    <div class="out"><span class="tag">甲死</span><div class="b ok">乙向甲的其他繼承人請求 250 萬</div></div>
+    <div class="out"><span class="tag">乙死</span><div class="b no">乙從未取得請求權，兒子不能請求</div></div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>請求權在法定財產制關係<b>消滅時</b>才發生（<span class="s">§1030-1 I</span>）。因乙死亡而消滅的瞬間，乙的權利能力也終止了（<span class="s">§6</span>），沒有辦法取得。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>理由不要寫「請求權不得繼承」。乙從來沒有這個權利，就談不上能不能繼承。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">身分法02-筆記-12-法定財產制關係消滅與一方死亡之剩餘財產分配§1030-1.md</span></div>
+</section>
+
+<!-- 13 -->
+<section class="card" id="c13">
+  <h2><span class="n">13</span>配偶過世，先分剩餘財產，再算繼承</h2>
+  <div class="scene">
+    <p>甲過世，留下婚後財產 1,200 萬。配偶乙有婚後財產 200 萬，另有子女丙、丁。</p>
+    <p class="q">乙一共拿多少？</p>
+  </div>
+  <div class="flow">
+    <div class="b">(1,200−200)÷2</div>
+    <div class="a"></div>
+    <div class="b q">乙先拿 500 萬<small>債權人身分</small></div>
+    <div class="a"></div>
+    <div class="b">剩 700 萬</div>
+    <div class="a"></div>
+    <div class="b ok">三人各 1/3<small>乙再拿約 233.3 萬</small></div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>乙有兩個身分，先以債權人取走剩餘財產分配，再以繼承人分遺產，兩者不混同（104 台上 773）。請求權是金錢債權，不能要求過戶一半房子（105 台上 1750）。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>題目沒給財產制、沒給生存配偶的財產時，不要硬算，直接算繼承。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">身分法02-筆記-13-剩餘財產分配請求權之性質及與繼承之關係105台上1750、104台上773.md</span></div>
+</section>
+
+<!-- 14 -->
+<section class="card" id="c14">
+  <h2><span class="n">14</span>婚前股票漲價不用分，配的股利要分</h2>
+  <div class="scene">
+    <p>甲婚前買了一張股票 100 萬，婚後漲到 130 萬，還領了 5 萬股利。甲婚後也繼承了一間房子，出租收了 20 萬租金。</p>
+    <p class="q">離婚時，哪些要列入甲的婚後財產？</p>
+  </div>
+  <div class="tree"><ul><li><span>甲的財產</span><ul><li class="off"><span>股票增值 30 萬：不列入，還是同一張股票</span></li><li class="hit"><span>股利 5 萬：列入，<span class="s">§1017 II</span> 視為婚後財產</span></li><li class="off"><span>繼承的房子：不列入，<span class="s">§1030-1 I 但書</span></span></li><li class="hit"><span>房子的租金 20 萬：列入</span></li></ul></li></ul></div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>先看是不是婚後取得，再看有沒有例外（繼承、其他無償取得、慰撫金）。孳息是多出來的財產，所以列入；增值只是價格變高，不列入。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>改用法定財產制之前的薪水，視為婚前財產（<span class="s">§1017 III</span>），不列入。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">身分法02-筆記-14-婚後財產之認定與不列入分配之財產§1017§1030-1I但書.md</span></div>
+</section>
+
+<!-- 15 -->
+<section class="card" id="c15">
+  <h2><span class="n">15</span>配偶送的車算不算，三種算法</h2>
+  <div class="scene">
+    <p>甲有房子 1,000 萬、存款 300 萬。乙有存款 500 萬，和甲婚後送的 B 車 100 萬。</p>
+    <p class="q">離婚時，乙可以請求多少？</p>
+  </div>
+  <div class="vs">
+    <div class="rule-c"><h4>無償取得說（主流）</h4>車不算。(1,300−500)÷2＝400 萬</div>
+    <div class="trap-c"><h4>有償取得說、預付說</h4>都是 350 萬。前者把車算進乙的財產，後者當作甲已先給 100 萬</div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>最高法院與林秀雄老師採無償取得說，因為條文沒有排除夫妻間的贈與。戴東雄老師採有償取得說，劉昭辰老師採預付說。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>退休金看狀態：還沒符合退休要件不列入；已經符合、只是還沒申請，現在實務認為要列入，但只算婚姻存續期間累積的部分。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">身分法02-筆記-15-夫妻間贈與與退休金之列入分配爭議§1030-1.md</span></div>
+</section>
+
+</main>
+<script src="../_eli5/app.js"></script>
+</body>
+</html>

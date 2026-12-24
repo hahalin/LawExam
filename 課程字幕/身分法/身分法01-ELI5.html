@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>身分法01 ELI5</title>
+<link rel="stylesheet" href="../_eli5/style.css">
+</head>
+<body data-lesson="身分法01">
+<main>
+
+<header class="lesson-head">
+  <h1>身分法01</h1>
+  <span class="sub">親屬通則・婚約・結婚要件（§967～§988-1）</span>
+</header>
+<p class="lesson-intro">先弄清楚<b>誰是親屬、幾親等、關係什麼時候消滅</b>，再進入婚約，最後是結婚的形式要件與實質要件。親等和姻親消滅會一路用到禁婚親與收養，前四張卡先算熟。</p>
+
+<div class="toolbar">
+  <div class="progress"><span class="txt">懂了 0 / 13</span><div class="bar"><i></i></div></div>
+  <button id="expand-all" type="button">全部展開</button>
+  <button id="collapse-all" type="button">全部收合</button>
+  <button id="reset-done" type="button">清除勾選</button>
+</div>
+
+<!-- 1 -->
+<section class="card" id="c1">
+  <h2><span class="n">1</span>身分法重視當事人意思，不套用保護交易安全的規定</h2>
+  <div class="scene">
+    <p>甲要娶姊姊，婚禮後才發現來的是妹妹。甲的室友想買紅色杯子，拿錯成藍色杯子結帳。</p>
+    <p class="q">兩個人都弄錯了，效果一樣嗎？</p>
+  </div>
+  <div class="vs">
+    <div class="rule-c"><h4>買錯杯子（財產法）</h4>意思表示錯誤，<span class="s">§88</span> 得撤銷。先維持有效，保護交易安全</div>
+    <div class="trap-c"><h4>娶錯人（身分法）</h4>欠缺結婚意思，婚姻無效。沒有交易安全要保護</div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>財產法追求風險平衡與交易安全；身分法追求倫常、家庭秩序與身分安定，特別尊重當事人意思。身分法的題目用<b>時間順序</b>解：事件一件一件看，判斷每一步的身分關係。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>看到民總的效力未定、得撤銷，不要直接搬過來。先問那條規定是不是為了保護交易安全。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">身分法01-筆記-01-身分法之規範目的與體系架構.md</span></div>
+</section>
+
+<!-- 2 -->
+<section class="card" id="c2">
+  <h2><span class="n">2</span>血親之配偶之血親，不是姻親</h2>
+  <div class="scene">
+    <p>甲的兒子 A 娶了 B。乙是 B 的父親。甲和乙是親家。</p>
+    <p class="q">甲、乙之間有親屬關係嗎？</p>
+  </div>
+  <div class="tree"><ul><li><span>姻親（<span class="s">§969</span>）</span><ul><li class="hit"><span>血親之配偶：舅媽、嫂嫂</span></li><li class="hit"><span>配偶之血親：岳父母</span></li><li class="hit"><span>配偶之血親之配偶：妯娌、連襟</span></li><li class="off"><span>血親之配偶之血親：親家，不算</span></li></ul></li></ul></div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>親屬只有血親與姻親。血親分自然血親、法定血親（收養），也分直系、旁系（<span class="s">§967</span>）。姻親只有三種（<span class="s">§969</span>）。甲、乙是血親之配偶之血親，沒有親屬關係，可以結婚。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>配偶不是姻親，是獨立的身分。父母各帶一個孩子再婚，兩個孩子沒有收養關係時，也不是親屬。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">身分法01-筆記-02-親屬之種類與姻親之範圍§967§969.md</span></div>
+</section>
+
+<!-- 3 -->
+<section class="card" id="c3">
+  <h2><span class="n">3</span>算姻親親等，數到等號就停</h2>
+  <div class="scene">
+    <p>甲想知道自己和舅媽是幾親等。甲→母親→外祖父母→舅舅，舅舅的配偶是舅媽。</p>
+    <p class="q">是三親等還是四親等？</p>
+  </div>
+  <div class="flow">
+    <div class="b">甲</div>
+    <div class="a lbl">1</div>
+    <div class="b">母</div>
+    <div class="a lbl">2</div>
+    <div class="b">外祖父母<small>同源</small></div>
+    <div class="a lbl">3</div>
+    <div class="b">舅舅</div>
+    <div class="a lbl">不加</div>
+    <div class="b ok">舅媽<small>旁系姻親三親等</small></div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>直系血親一世為一親等；旁系血親先數到同源，再往下數到對方，加總（<span class="s">§968</span>）。姻親跟著配偶的親系與親等走（<span class="s">§970</span>），所以舅媽和舅舅一樣是三親等。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>夫妻之間不能再加一。兩端都是等號也一樣：甲的太太和甲的姑丈，算甲和姑姑就好，三親等。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">身分法01-筆記-03-親系與親等之計算§968§970.md</span></div>
+</section>
+
+<!-- 4 -->
+<section class="card" id="c4">
+  <h2><span class="n">4</span>配偶死亡不會消滅姻親關係，想終止要雙方合意</h2>
+  <div class="scene">
+    <p>甲乙的獨子 A 娶了 B，A 意外死亡。B 沒有再婚，照顧甲乙到老。甲乙想收養 B，把遺產留給 B。</p>
+    <p class="q">甲乙可以直接收養 B 嗎？</p>
+  </div>
+  <div class="flow">
+    <div class="b">B 與甲乙<small>直系姻親一親等</small></div>
+    <div class="a lbl"><span class="s">§1073-1</span></div>
+    <div class="b no">不得收養</div>
+    <div class="a lbl">類推 <span class="s">§1080</span></div>
+    <div class="b q">合意終止姻親</div>
+    <div class="a"></div>
+    <div class="b ok">可以收養</div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>姻親關係因離婚或結婚經撤銷而消滅（<span class="s">§971</span>）。死亡、死亡後再婚都不是消滅原因。實務（112 台簡抗 106）認為，收養與婚姻都能合意解消，只有姻親不行，是法律漏洞，為保障人格自由，得類推 <span class="s">§1080 I、II</span> 合意終止。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>舊法規定夫死妻再婚會消滅姻親，74 年已刪除。自然血親不能以意思表示消滅，登報斷絕父子關係沒有效力。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">身分法01-筆記-04-親屬關係之消滅與姻親關係之合意終止§971§1080.md</span></div>
+</section>
+
+<!-- 5 -->
+<section class="card" id="c5">
+  <h2><span class="n">5</span>父母代訂的婚約無效，事後承認也不會生效</h2>
+  <div class="scene">
+    <p>甲 10 歲時，父母替他和乙訂了婚。甲 20 歲時說：「我承認這個婚約。」</p>
+    <p class="q">這個婚約現在有效嗎？</p>
+  </div>
+  <div class="fork">
+    <div class="cond">誰訂的婚約</div>
+    <div class="out"><span class="tag">本人</span><div class="b ok">滿 17 歲才可以；未成年要法代同意</div></div>
+    <div class="out"><span class="tag">他人代訂</span><div class="b no">無效，承認也沒用，要重新訂</div></div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>婚約要自行訂定（<span class="s">§972</span>）、滿 17 歲（<span class="s">§973</span>）、未成年人得法定代理人同意（<span class="s">§974</span>）。林秀雄老師認為違反任何一項都是無效，因為訂婚不當然有共同生活，沒有既成事實需要保護。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>不要寫成無權代理的效力未定。未滿 17 歲另有得撤銷說（類推 <span class="s">§989</span>）；未得同意另有效力未定說（<span class="s">§79</span>，早期實務）。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">身分法01-筆記-05-婚約之要件與瑕疵效力§972§973§974.md</span></div>
+</section>
+
+<!-- 6 -->
+<section class="card" id="c6">
+  <h2><span class="n">6</span>解除婚約後請求財產上損害，請求的人必須沒有過失</h2>
+  <div class="scene">
+    <p>甲乙訂婚，甲付了喜餅、婚紗訂金 10 萬。後來婚沒結成，甲自己也有一點過失。</p>
+    <p class="q">甲要不要得回 10 萬？</p>
+  </div>
+  <div class="fork">
+    <div class="cond">甲有過失</div>
+    <div class="out"><span class="tag">乙違反婚約</span><div class="b ok">可以，<span class="s">§978</span> 不問甲有無過失</div></div>
+    <div class="out"><span class="tag">甲依 §976 解除</span><div class="b no">不行，<span class="s">§977 I</span> 要求無過失</div></div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>婚約不能強迫履行（<span class="s">§975</span>），只能請求賠償。對方有 <span class="s">§976</span> 事由時，以意思表示解除，不必起訴。合意解除沒有損害賠償，除非另外約定。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>財產上損害要求請求人無過失的，只有 <span class="s">§977 I</span>。慰撫金則一律要求無過失。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">身分法01-筆記-06-婚約之解除與違反婚約之損害賠償§975至§979.md</span></div>
+</section>
+
+<!-- 7 -->
+<section class="card" id="c7">
+  <h2><span class="n">7</span>婚沒結成可以要回贈與物，只有對方死亡時不行</h2>
+  <div class="scene">
+    <p>甲送乙一枚訂婚鑽戒，之後婚沒有結成。可能是合意解除、乙反悔，或乙車禍過世。</p>
+    <p class="q">哪一種情形甲不能要回鑽戒？</p>
+  </div>
+  <div class="tree"><ul><li><span>婚約的結局</span><ul><li class="hit"><span>無效、解除、撤銷 → <span class="s">§979-1</span> 可以請求返還</span></li><li class="hit"><span>違反婚約 → 類推 <span class="s">§979-1</span></span></li><li class="off"><span>一方死亡 → 不得請求返還</span></li></ul></li></ul></div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>返還贈與物的請求權時效是 2 年（<span class="s">§979-2</span>）。婚約被撤銷或無效時，損害賠償類推 <span class="s">§999</span>，不類推要求無過失的 <span class="s">§977 I</span>。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>死亡不能用不當得利的想法去推。立法理由明說，基於倫理情感不得請求返還。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">身分法01-筆記-07-婚約之撤銷無效與贈與物返還§979-1§979-2.md</span></div>
+</section>
+
+<!-- 8 -->
+<section class="card" id="c8">
+  <h2><span class="n">8</span>97 年 5 月 23 日以後結婚，沒有登記就不成立</h2>
+  <div class="scene">
+    <p>甲乙在民國 80 年登記結婚，但沒有辦公開儀式。丙丁在民國 111 年登記結婚，其中一位證人只聽丙說「我們要結婚」，沒有問過丁。</p>
+    <p class="q">這兩對的婚姻有效嗎？</p>
+  </div>
+  <div class="vs">
+    <div class="rule-c"><h4>97/5/22 以前：儀式婚</h4>公開儀式＋2 位證人。登記只有推定效力，甲乙沒有儀式，無效</div>
+    <div class="trap-c"><h4>97/5/23 起：登記婚</h4>書面＋2 位證人簽名＋登記。證人沒有親自見聞丁的真意，無效</div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>先看結婚日期再選法律，新法不溯及既往。證人必須親自向雙方確認真意（<span class="s">§982</span>），但登記時不用到場。欠缺方式的結婚無效（<span class="s">§988 ①</span>）。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>甲乙在 80 年辦的登記，不會因為 97 年修法就變成有效要件。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">身分法01-筆記-08-結婚之形式要件與證人資格§982.md</span></div>
+</section>
+
+<!-- 9 -->
+<section class="card" id="c9">
+  <h2><span class="n">9</span>假結婚是無效，被騙而結婚是得撤銷</h2>
+  <div class="scene">
+    <p>甲收了 20 萬當人頭，和外籍人士辦了結婚登記，兩人從來沒有要一起生活。20 年後甲想和乙結婚，戶籍上卻是已婚。</p>
+    <p class="q">甲要打離婚官司嗎？</p>
+  </div>
+  <div class="tree"><ul><li><span>結婚當時有沒有意識</span><ul><li class="off"><span>沒有意識、精神錯亂 → 得撤銷（<span class="s">§996</span>）</span></li><li><span>有意識</span><ul><li class="hit"><span>不想結卻表示要結 → 無效</span></li><li class="off"><span>被詐欺、被脅迫 → 得撤銷（<span class="s">§997</span>）</span></li></ul></li></ul></li></ul></div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>欠缺結婚意思，婚姻直接無效，要打的是確認婚姻無效之訴。撤銷都有 6 個月期間。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>結婚看<b>結婚能力</b>，不看行為能力。受監護宣告的人，結婚當時意識清楚，仍然可以有效結婚。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">身分法01-筆記-09-結婚能力與結婚意思§996§997.md</span></div>
+</section>
+
+<!-- 10 -->
+<section class="card" id="c10">
+  <h2><span class="n">10</span>未滿 18 歲結婚是得撤銷，懷孕後就不能撤銷</h2>
+  <div class="scene">
+    <p>甲 17 歲，和乙登記結婚成功。甲的父母想撤銷這個婚姻，但甲已經懷孕。</p>
+    <p class="q">父母還可以請求撤銷嗎？</p>
+  </div>
+  <div class="flow">
+    <div class="b">未滿 18 歲<small><span class="s">§980</span></small></div>
+    <div class="a"></div>
+    <div class="b">得撤銷<small>當事人、法定代理人</small></div>
+    <div class="a lbl">已滿 18 或已懷胎</div>
+    <div class="b no">不得撤銷</div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>112 年起，成年與結婚年齡都是 18 歲，所以未成年人結婚須得同意（舊 <span class="s">§981</span>）和已婚未成年人有行為能力（舊 <span class="s">§13 III</span>）一起刪除。監護關係存續中，監護人與受監護人原則上不得結婚，但經受監護人父母同意就可以（<span class="s">§984</span>）。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>婚約年齡是 17 歲，未成年人訂婚仍要法定代理人同意，<span class="s">§974</span> 沒有刪。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">身分法01-筆記-10-法定結婚年齡與監護關係之限制§980§984§989.md</span></div>
+</section>
+
+<!-- 11 -->
+<section class="card" id="c11">
+  <h2><span class="n">11</span>舅舅離婚可以娶舅媽，舅舅過世反而不行</h2>
+  <div class="scene">
+    <p>甲和舅媽互有好感。情形一：舅舅和舅媽離婚了。情形二：舅舅過世了。</p>
+    <p class="q">兩種情形，甲都能和舅媽結婚嗎？</p>
+  </div>
+  <div class="fork">
+    <div class="cond">旁系姻親三親等、輩分不同</div>
+    <div class="out"><span class="tag">離婚</span><div class="b ok">姻親消滅，旁系不受 <span class="s">§983 II</span> 限制，可以</div></div>
+    <div class="out"><span class="tag">死亡</span><div class="b no">姻親還在，<span class="s">§983 I ③</span> 不行</div></div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>直系血親、直系姻親永遠不能結婚，關係消滅後也一樣（<span class="s">§983 II、III</span>）。旁系血親六親等以內不行，例外要同時具備：因收養成立、四或六親等、輩分相同。旁系姻親五親等以內且輩分不同才不行。違反的結婚無效。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>收養的例外三個要件缺一不可。另外，生父和被推定為別人子女的女兒，在法律上沒有親屬關係，仍因<b>事實上的直系血親</b>不得結婚。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">身分法01-筆記-11-禁婚親之範圍與關係消滅後之限制§983.md</span></div>
+</section>
+
+<!-- 12 -->
+<section class="card" id="c12">
+  <h2><span class="n">12</span>重婚例外有效，要後婚的兩個人都善意且無過失</h2>
+  <div class="scene">
+    <p>甲和乙經法院判決離婚確定，甲和丙結婚。後來離婚判決被再審廢棄，甲、丙事前都不知情，也沒有過失。</p>
+    <p class="q">甲現在有幾個有效的婚姻？</p>
+  </div>
+  <div class="flow">
+    <div class="b">離婚判決被廢棄</div>
+    <div class="a"></div>
+    <div class="b q">甲丙雙方善意且無過失</div>
+    <div class="a"></div>
+    <div class="b ok">甲丙婚姻有效</div>
+    <div class="a"></div>
+    <div class="b">甲乙婚姻視為消滅<small>自甲丙結婚之日起</small></div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>重婚原則上無效（<span class="s">§988 ③</span>）。例外只限信賴兩願離婚登記或離婚確定判決，而且<b>雙方</b>都善意無過失。前婚自後婚成立之日視為消滅（<span class="s">§988-1</span>）。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>前婚消滅的時點是後婚成立日，不是離婚判決確定日。只有一方善意，現行法下後婚仍然無效。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">身分法01-筆記-12-重婚之無效與善意例外§985§988③§988-1.md</span></div>
+</section>
+
+<!-- 13 -->
+<section class="card" id="c13">
+  <h2><span class="n">13</span>§988 溯及既往，§988-1 不溯及既往</h2>
+  <div class="scene">
+    <p>民國 85 年，甲信賴離婚判決與丙結婚，只有丙善意且無過失。依當時的釋字 362，後婚有效。96 年修法改成雙方都要善意。</p>
+    <p class="q">甲丙的婚姻會因為修法變成無效嗎？</p>
+  </div>
+  <div class="flow">
+    <div class="b">釋字 362<small>一方善意</small></div>
+    <div class="a"></div>
+    <div class="b">釋字 552<small>雙方善意</small></div>
+    <div class="a"></div>
+    <div class="b">96 年修法<small>雙方善意</small></div>
+  </div>
+  <div class="vs">
+    <div class="rule-c"><h4>多數說（劉宏恩）</h4>只溯及到釋字 552 之後。85 年的後婚已形成身分秩序，仍有效</div>
+    <div class="trap-c"><h4>少數說（戴東雄）</h4>溯及到釋字 362 時期，把過寬的標準矯正回來，後婚無效</div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>親屬編施行法 <span class="s">§4-1 II</span> 明文讓 <span class="s">§988</span> 適用於修正前的重婚。<span class="s">§988-1</span> 沒有溯及規定，舊時期並存的前後婚仍都有效，不想繼續就依 <span class="s">§1052 I ①</span> 離婚。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>不要把兩條的時間效力混在一起。若 <span class="s">§988-1</span> 也溯及，原本有效的前婚會突然消滅，剩餘財產和繼承都要重算。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">身分法01-筆記-13-§988溯及既往之範圍與§988-1不溯及施行法§4-1.md</span></div>
+</section>
+
+</main>
+<script src="../_eli5/app.js"></script>
+</body>
+</html>

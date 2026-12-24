@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>身分法03 ELI5</title>
+<link rel="stylesheet" href="../_eli5/style.css">
+</head>
+<body data-lesson="身分法03">
+<main>
+
+<header class="lesson-head">
+  <h1>身分法03</h1>
+  <span class="sub">剩餘財產分配進階計算・約定財產制・兩願與調解離婚（§1017～§1052-1）</span>
+</header>
+<p class="lesson-intro">這堂前面 12 張幾乎都是<b>計算</b>。看到情境先自己列「甲欄、乙欄」算一次，再點開規則。最後三張換到共同財產制與離婚方式。</p>
+
+<div class="toolbar">
+  <div class="progress"><span class="txt">懂了 0 / 15</span><div class="bar"><i></i></div></div>
+  <button id="expand-all" type="button">全部展開</button>
+  <button id="collapse-all" type="button">全部收合</button>
+  <button id="reset-done" type="button">清除勾選</button>
+</div>
+
+<!-- 1 -->
+<section class="card" id="c1">
+  <h2><span class="n">1</span>扣完債務是負數，就當作 0</h2>
+  <div class="scene">
+    <p>甲婚後財產 200 萬，婚後債務 300 萬。乙婚後財產 60 萬，沒有債務。兩人離婚。</p>
+    <p class="q">甲可以向乙請求多少？</p>
+  </div>
+  <div class="flow">
+    <div class="b">甲 200−300</div>
+    <div class="a"></div>
+    <div class="b q">沒有剩餘，算 0</div>
+    <div class="a"></div>
+    <div class="b">(60−0)÷2</div>
+    <div class="a"></div>
+    <div class="b ok">30 萬</div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>條文說「如有剩餘」才分，沒有剩餘就是 0（<span class="s">§1030-1 I</span>）。財產價值原則上看法定財產制關係消滅時；兩願離婚看登記日；裁判離婚看<b>起訴時</b>（<span class="s">§1030-4 I</span>）。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>用 −100 去算，甲會要到 80 萬，比乙全部的財產還多。題目給了起訴時、判決時兩個股價，裁判離婚選起訴時。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">身分法03-筆記-01-剩餘財產不計負數與價值認定時點§1030-1§1030-4.md</span></div>
+</section>
+
+<!-- 2 -->
+<section class="card" id="c2">
+  <h2><span class="n">2</span>改用法定財產制之前欠的債，視為婚前債務</h2>
+  <div class="scene">
+    <p>甲乙結婚前 10 年採分別財產制，期間甲欠了 80 萬。之後改用法定財產制，甲又欠了 50 萬。</p>
+    <p class="q">算剩餘財產時，甲可以扣 130 萬嗎？</p>
+  </div>
+  <div class="fork">
+    <div class="cond">甲的債務</div>
+    <div class="out"><span class="tag">80 萬</span><div class="b no">類推 <span class="s">§1017 III</span>，視為婚前債務，不扣</div></div>
+    <div class="out"><span class="tag">50 萬</span><div class="b ok">婚後債務，可以扣</div></div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p><span class="s">§1017 III</span> 只說改用前的「財產」視為婚前財產，沒有提到債務，這是漏洞，所以類推。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p><span class="s">§1017 II</span> 不用類推到債務。婚前房屋在婚後產生的稅費，本來就是婚後債務，直接列入就好。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">身分法03-筆記-02-婚後債務之認定與§1017之類推§1017§1030-1.md</span></div>
+</section>
+
+<!-- 3 -->
+<section class="card" id="c3">
+  <h2><span class="n">3</span>婚後貸款修婚前的房子，最高法院認為還是婚後債務</h2>
+  <div class="scene">
+    <p>甲婚後財產 500 萬，婚後貸款 300 萬，全部拿去修婚前的 A 屋。乙沒有財產。</p>
+    <p class="q">這 300 萬可以扣嗎？</p>
+  </div>
+  <div class="vs">
+    <div class="rule-c"><h4>形式說（最高法院）</h4>發生在婚後就是婚後債務。(500−300)÷2＝100 萬</div>
+    <div class="trap-c"><h4>實質說（高院）</h4>錢用在婚前財產，不扣。500÷2＝250 萬</div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>形式說每一步都有條文依據。結果若不公平，由法院依 <span class="s">§1030-1 II、III</span> 調整。林秀雄老師也採形式說。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>婚前債務在婚後產生的利息，是同一個爭點：形式說認為利息是婚後債務。採形式說時，記得補一句「顯失公平由法院調整」。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">身分法03-筆記-03-婚後債務用於婚前財產之實質說與形式說§1030-1.md</span></div>
+</section>
+
+<!-- 4 -->
+<section class="card" id="c4">
+  <h2><span class="n">4</span>剩餘財產分配請求權：知道後 2 年、離婚後 5 年</h2>
+  <div class="scene">
+    <p>甲乙離婚 4 年後，乙才發現甲當時藏了 1,000 萬。</p>
+    <p class="q">乙還可以請求嗎？</p>
+  </div>
+  <div class="fork">
+    <div class="cond">發現藏錢</div>
+    <div class="out"><span class="tag">離婚 4 年</span><div class="b ok">可以，但要在知道後 2 年內，且不能超過離婚後 5 年</div></div>
+    <div class="out"><span class="tag">離婚 6 年</span><div class="b no">已逾 5 年</div></div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>時效規定在 <span class="s">§1030-1 V</span>。平均分配不公平時，法院可以調整或免除，要一起看家事勞動、照顧子女、分居時間等因素（<span class="s">§1030-1 II、III</span>）。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>前婚姻依 <span class="s">§988-1</span> 視為消滅時，5 年從<b>撤銷離婚登記或廢棄離婚判決確定時</b>起算，不是從後婚成立時。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">身分法03-筆記-04-剩餘財產分配之調整與消滅時效§1030-1II至V§988-1III.md</span></div>
+</section>
+
+<!-- 5 -->
+<section class="card" id="c5">
+  <h2><span class="n">5</span>拿婚後的錢還婚前的債，要加回來</h2>
+  <div class="scene">
+    <p>甲婚前欠 60 萬。婚後存了 100 萬，拿 60 萬還清婚前的債，剩 40 萬。乙沒有財產。</p>
+    <p class="q">乙只能分 20 萬嗎？</p>
+  </div>
+  <div class="flow">
+    <div class="b">剩 40 萬</div>
+    <div class="a lbl"><span class="s">§1030-2 I</span></div>
+    <div class="b q">加回 60 萬</div>
+    <div class="a"></div>
+    <div class="b">100 萬</div>
+    <div class="a"></div>
+    <div class="b ok">乙得請求 50 萬</div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>把財產分成兩區：要分配的（婚後財產、婚後債務）和不分配的（婚前財產、婚前債務、繼承、贈與、慰撫金）。<b>跨區</b>清償就要調整，當作沒還過。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>用婚前財產或慰撫金還婚後債務，加回的是<b>債務</b>，不是財產。同一區互相清償，不用調整。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">身分法03-筆記-05-以自己財產清償自己債務之納入計算§1030-2.md</span></div>
+</section>
+
+<!-- 6 -->
+<section class="card" id="c6">
+  <h2><span class="n">6</span>替配偶還債，配偶只是改成欠你</h2>
+  <div class="scene">
+    <p>甲有婚前債務 100 萬、婚後債務 40 萬、婚後財產 80 萬。乙有 200 萬，替甲還清 140 萬。</p>
+    <p class="q">還債之後，甲可以向乙請求的金額會變多嗎？</p>
+  </div>
+  <div class="flow">
+    <div class="b">帳面上甲變成 0、可要 100 萬<small>不合理</small></div>
+    <div class="a lbl">類推 <span class="s">§1030-2</span></div>
+    <div class="b q">加回婚前的 100 萬</div>
+    <div class="a"></div>
+    <div class="b">甲 80+100−140＝40</div>
+    <div class="a"></div>
+    <div class="b ok">仍是 80 萬</div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>替他方還債後，得請求償還（<span class="s">§1023 II</span>），所以乙多了債權、甲多了債務。甲原本不列入的婚前債務變成婚後債務，性質<b>轉變</b>了，要類推調整。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p><span class="s">§1030-2</span> 只規定自己的財產還自己的債。清償他方債務是<b>類推</b>適用，不是直接適用。性質沒有轉變的部分不用調整。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">身分法03-筆記-06-清償他方債務與財產性質轉變之類推§1023§1030-2.md</span></div>
+</section>
+
+<!-- 7 -->
+<section class="card" id="c7">
+  <h2><span class="n">7</span>配偶把房子送給外遇對象，離婚前就能撤銷</h2>
+  <div class="scene">
+    <p>甲乙還沒離婚。甲送爸爸一台 100 萬的車慶祝退休，又把一間套房送給外遇對象丙。</p>
+    <p class="q">乙可以撤銷哪一個？</p>
+  </div>
+  <div class="fork">
+    <div class="cond">有害及乙將來的分配</div>
+    <div class="out"><span class="tag">送爸爸車</span><div class="b no">履行道德上義務之相當贈與，不能撤</div></div>
+    <div class="out"><span class="tag">送丙套房</span><div class="b ok">聲請法院撤銷 <span class="s">§1020-1</span></div></div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>婚姻存續中還沒有分配請求權，用不上 <span class="s">§244</span>，所以另設 <span class="s">§1020-1</span> 保全將來的權利。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>期間很短：知悉後 6 個月、行為後 1 年（<span class="s">§1020-2</span>）。不要跟 <span class="s">§245</span> 的 1 年、10 年搞混。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">身分法03-筆記-07-剩餘財產分配請求權之事前保全§1020-1§1020-2.md</span></div>
+</section>
+
+<!-- 8 -->
+<section class="card" id="c8">
+  <h2><span class="n">8</span>來不及撤銷，還可以把數字追加回來</h2>
+  <div class="scene">
+    <p>甲為了讓乙少分，把 500 萬的房子送給丙，自己剩存款 300 萬。3 年後兩人離婚，房子漲到 700 萬。</p>
+    <p class="q">乙可以拿多少？向誰拿？</p>
+  </div>
+  <div class="flow">
+    <div class="b">300＋500<small>用處分時的價格</small></div>
+    <div class="a"></div>
+    <div class="b">800÷2＝400</div>
+    <div class="a"></div>
+    <div class="b">甲付 300</div>
+    <div class="a"></div>
+    <div class="b ok">不足 100 向丙請求</div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>離婚前 5 年內，為減少他方分配而處分的婚後財產，要追加計算（<span class="s">§1030-3 I</span>）。甲不夠付，才就不足額向丙請求（<span class="s">§1030-3 II</span>）。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>追加只是計算，丙不用還房子。價格看<b>處分時</b>（<span class="s">§1030-4 II</span>）。丙若是花錢買的，要顯不相當的低價才能請求。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">身分法03-筆記-08-追加計算與對第三人之返還請求§1030-3§1030-4II.md</span></div>
+</section>
+
+<!-- 9 -->
+<section class="card" id="c9">
+  <h2><span class="n">9</span>自由處分金剩下的錢，當作預付的分配額</h2>
+  <div class="scene">
+    <p>甲淨財產 150 萬，乙 100 萬。甲每月給乙自由處分金，離婚時戶頭還剩 30 萬。</p>
+    <p class="q">乙還可以請求多少？</p>
+  </div>
+  <div class="vs">
+    <div class="rule-c"><h4>預付說（林秀雄）</h4>當作還沒給：(180−100)÷2＝40，扣已給的 30，再給 10 萬</div>
+    <div class="trap-c"><h4>無償取得說</h4>30 萬不算：(150−100)÷2＝25 萬</div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>自由處分金由夫妻協議，在家庭生活費用以外（<span class="s">§1018-1</span>）。另有有償取得說，算出來也是 10 萬。已經花掉的不用算。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>林秀雄老師對<b>夫妻間贈與</b>採無償取得說，對<b>自由處分金</b>採預付說，不要寫混。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">身分法03-筆記-09-自由處分金於剩餘財產分配之評價§1018-1.md</span></div>
+</section>
+
+<!-- 10 -->
+<section class="card" id="c10">
+  <h2><span class="n">10</span>公務員的退休金，離婚配偶可以分重疊年資的一半</h2>
+  <div class="scene">
+    <p>甲當公務員 40 年，其中 20 年和乙有婚姻關係。退休金 600 萬。兩人離婚。</p>
+    <p class="q">乙可以分多少退休金？</p>
+  </div>
+  <div class="flow">
+    <div class="b">600 萬</div>
+    <div class="a lbl">×20/40</div>
+    <div class="b">300 萬</div>
+    <div class="a lbl">×1/2</div>
+    <div class="b ok">150 萬</div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>公務人員退休資遣撫卹法 <span class="s">§82</span>：婚姻滿 2 年、採法定或共同財產制、因離婚而消滅。這筆和 <span class="s">§1030-1</span> 分開算。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>有互惠條款：乙自己有退休金時，甲也要能分乙的，乙才能分甲的。因死亡而消滅時不適用。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">身分法03-筆記-10-離婚配偶對公務人員退休金之分配公務人員退休資遣撫卹法§82.md</span></div>
+</section>
+
+<!-- 11 -->
+<section class="card" id="c11">
+  <h2><span class="n">11</span>分居期間的扶養費，實務看付了沒有</h2>
+  <div class="scene">
+    <p>甲有 300 萬，乙 0 元。分居期間，甲應該付給乙 90 萬扶養費，到離婚起訴時還沒付。</p>
+    <p class="q">這 90 萬在算剩餘財產時怎麼處理？</p>
+  </div>
+  <div class="vs">
+    <div class="rule-c"><h4>實務（106 台上 2424）</h4>未付：不列入。300÷2＝150，另加債權 90。已付：列入</div>
+    <div class="trap-c"><h4>林秀雄</h4>不管付了沒，甲的債務要扣，乙的債權是無償取得不計。210÷2＝105，另加 90</div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>林秀雄老師批評，用付款時間切分沒有條文依據。應回到 <span class="s">§1030-1 I</span> 逐筆判斷：能排除的只有無償取得和慰撫金。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>代墊<b>子女</b>扶養費不一樣。那是用自己的婚後財產換來的債權，林秀雄老師認為一律列入。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">身分法03-筆記-11-夫妻間扶養債權與代墊子女扶養費之評價§1030-1.md</span></div>
+</section>
+
+<!-- 12 -->
+<section class="card" id="c12">
+  <h2><span class="n">12</span>賣掉婚前的廠房換新廠房，新廠房算婚後財產嗎</h2>
+  <div class="scene">
+    <p>甲婚後借 1,000 萬買 B 廠房，再賣掉婚前的 A 廠房得 1,000 萬還債。離婚時 B 漲到 1 億，甲另有 2 億現金。</p>
+    <p class="q">B 廠房要列入分配嗎？</p>
+  </div>
+  <div class="vs">
+    <div class="rule-c"><h4>變形替代說</h4>B 是 A 換來的，仍是婚前財產。2 億÷2＝1 億</div>
+    <div class="trap-c"><h4>形式說</h4>B 是婚後取得，要列入；婚前的 1,000 萬加回債務。2.9 億÷2＝1.45 億</div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>形式說一步一步看：借錢、買 B、賣 A、還債。只有賣 A 是用婚前財產清償婚後債務，依 <span class="s">§1030-2</span> 把 1,000 萬加回債務。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>加回的是投入當時的 1,000 萬，不是現在的 1 億。兩個 106 年的最高法院判決結論不同，二試要兩說並陳。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">身分法03-筆記-12-婚前財產變賣後之變形替代說與形式說§1030-2.md</span></div>
+</section>
+
+<!-- 13 -->
+<section class="card" id="c13">
+  <h2><span class="n">13</span>共同財產制：死亡直接對半，離婚先拿回婚前的</h2>
+  <div class="scene">
+    <p>甲乙採共同財產制。甲帶進 200 萬，乙 0 元，婚後一起增加 600 萬。</p>
+    <p class="q">離婚和甲死亡，乙各拿多少？</p>
+  </div>
+  <div class="fork">
+    <div class="cond">共同財產 800 萬</div>
+    <div class="out"><span class="tag">離婚</span><div class="b ok">甲先取回 200，剩 600 對半，乙 300 <span class="s">§1040</span></div></div>
+    <div class="out"><span class="tag">甲死亡</span><div class="b ok">直接對半，乙 400 <span class="s">§1039</span></div></div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>共同財產是公同共有，但不包括特有財產：個人使用之物、職業必需之物、書面聲明的贈物（<span class="s">§1031-1</span>）。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>分別財產制沒有剩餘財產分配，但配偶仍然有繼承權。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">身分法03-筆記-13-分別財產制與共同財產制之分配§1031§1039§1040§1044.md</span></div>
+</section>
+
+<!-- 14 -->
+<section class="card" id="c14">
+  <h2><span class="n">14</span>離婚證人沒問過另一方，離婚無效</h2>
+  <div class="scene">
+    <p>甲找丙、丁喝酒訴苦，丙、丁當場在離婚協議書上簽名當證人。甲回家後，乙才簽名，兩人去辦了登記。</p>
+    <p class="q">這個離婚有效嗎？</p>
+  </div>
+  <div class="flow">
+    <div class="b">甲簽</div>
+    <div class="a"></div>
+    <div class="b">丙丁簽<small>沒有問過乙</small></div>
+    <div class="a"></div>
+    <div class="b">乙簽</div>
+    <div class="a"></div>
+    <div class="b">登記</div>
+    <div class="a"></div>
+    <div class="b no">離婚無效</div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>兩願離婚要有書面、2 位以上證人簽名、戶政登記（<span class="s">§1050</span>），還要雙方有離婚真意並自行為之（<span class="s">§1049</span>）。證人不必在場，但要親見或親聞雙方的真意（68 台上 3792）。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>簽了協議書後對方反悔，不能訴請他協同登記。學者認為 74 年起已改為登記制，戶政人員也會確認真意，證人的瑕疵應可治癒。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">身分法03-筆記-14-兩願離婚之要件與證人瑕疵治癒爭議§1049§1050.md</span></div>
+</section>
+
+<!-- 15 -->
+<section class="card" id="c15">
+  <h2><span class="n">15</span>在法院調解離婚，簽名當下婚姻就結束</h2>
+  <div class="scene">
+    <p>甲乙在法院調解室達成離婚協議，兩人都在筆錄上簽名。甲回家後反悔，說：「反正我不去登記。」</p>
+    <p class="q">婚姻還在嗎？</p>
+  </div>
+  <div class="vs">
+    <div class="rule-c"><h4>法院調解、和解 <span class="s">§1052-1</span></h4>成立時婚姻就消滅，不用登記</div>
+    <div class="trap-c"><h4>鄉鎮市公所、律師事務所</h4>不適用。仍要依 <span class="s">§1050</span> 登記才生效</div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>三種離婚的生效時點不同：兩願離婚是登記完畢時，調解與和解是成立時，裁判離婚是判決確定時。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>法院通知戶政機關只是事後處理，不影響生效。學者批評這個制度讓當事人沒有反悔的時間，不夠慎重。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">身分法03-筆記-15-調解離婚與和解離婚之要件效力與檢討§1052-1.md</span></div>
+</section>
+
+</main>
+<script src="../_eli5/app.js"></script>
+</body>
+</html>
