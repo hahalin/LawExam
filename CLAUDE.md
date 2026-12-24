@@ -66,4 +66,4 @@ epub / pdf 轉換目前不需要，不要主動提。
 - 目錄與上一份／下一份顯示的筆記標題取自筆記第一行 `#` 大標題（去掉「民法NN 筆記：」前綴、「——」後摘要、結尾的（講義…）），檔名只當滑鼠提示；要改目錄上的名字就改大標題。
 - `.github/workflows/pages.yml`：每次 push 到 master 自動重產 `index.html`、`toc.json` 並發佈 Pages（Settings → Pages → Source 須選 GitHub Actions）；不 commit 回 repo。README 仍需手動跑 `build_readme.py`。
 - repo 根目錄 `.nojekyll` 不可刪（否則 `_eli5/` 不會發佈）。
-- PDF 與字幕原始 html（ELI5 除外）在 `.gitignore`：只留本機，不進 git、不上網站。2026/10/18 已清掉舊歷史，從單一 commit 重新開始。
+- PDF 與字幕原始 html（ELI5 除外）在 `.gitignore`：只留本機，不進 git、不上網站。例外：`考古題/2026 一二試/` 的 PDF 要進 git（Frank 2026/12/24 決定）。2026/10/18 已清掉舊歷史，從單一 commit 重新開始。
