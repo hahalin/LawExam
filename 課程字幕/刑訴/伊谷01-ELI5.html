@@ -1,0 +1,551 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>刑訴伊谷01 ELI5</title>
+<link rel="stylesheet" href="../_eli5/style.css">
+</head>
+<body data-lesson="刑訴伊谷01">
+<main>
+
+<header class="lesson-head">
+  <h1>刑訴伊谷01</h1>
+  <span class="sub">刑事訴訟的完整流程・偵查主體與檢察一體・偵查終結（§251～§254）・行政簽結（§260）・再議與聲請准許提起自訴・起訴書・卷證併送・起訴審查（§161）・訴訟繫屬・準備程序（§273）・簡式審判、簡易判決、協商・審判期日・第三審上訴理由（§377～§381）・就審期間（§272）・非常上訴與再審・發查與退案・令狀原則・羈押（§101）・被告的權利・釋字737・被害人訴訟參與・實質蒞庭</span>
+</header>
+<p class="lesson-intro">每張卡先看情境和圖，自己想一下答案，再點開「規則」和「陷阱」。想不出來就直接點，不用硬撐。</p>
+
+<div class="toolbar">
+  <div class="progress"><span class="txt">懂了 0 / 24</span><div class="bar"><i></i></div></div>
+  <button id="expand-all" type="button">全部展開</button>
+  <button id="collapse-all" type="button">全部收合</button>
+  <button id="reset-done" type="button">清除勾選</button>
+</div>
+
+<!-- 1 -->
+<section class="card" id="c1">
+  <h2><span class="n">1</span>一個搜索違法，後面三個程序都會受影響</h2>
+  <div class="scene">
+    <p>警察沒有搜索票，進甲的房間找到一包毒品。檢察官用這包毒品起訴甲，法院也用它判甲有罪。</p>
+    <p class="q">違法的只有搜索那一步嗎？</p>
+  </div>
+  <div class="tree"><ul><li><span>違法搜索</span><ul><li class="hit"><span>證據：毒品有沒有證據能力（§158-4）</span></li><li class="hit"><span>救濟：抗告、準抗告（§404、§416）</span></li><li class="hit"><span>判決：違背法令，可以上訴嗎（§378～§380）</span></li></ul></li></ul></div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>不是。程序法的特色是前後相連：<b>強制處分</b>違法，會影響<b>證據能力</b>、<b>救濟</b>，也會影響<b>判決</b>是否違背法令。所以要先把整個程序讀完一次，再回來讀細節。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>違法取得的證據<b>不是一律</b>沒有證據能力。沒有特別規定時，法院要權衡<b>人權保障</b>和<b>公共利益</b>（<span class="s">§158-4</span>）。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">伊谷01-筆記-01-違法搜索會影響後面哪些程序刑事訴訟法的讀法.md</span></div>
+</section>
+
+<!-- 2 -->
+<section class="card" id="c2">
+  <h2><span class="n">2</span>警察調查，檢察官決定要不要起訴</h2>
+  <div class="scene">
+    <p>甲到派出所說「乙打我」。警察問了乙、調了監視器。乙的朋友對警察說：「拜託不要起訴他。」</p>
+    <p class="q">警察可以決定不起訴乙嗎？</p>
+  </div>
+  <div class="vs">
+    <div><h4>一元論（臺灣）</h4>偵查主體<b>只有檢察官</b><br>警察是輔助機關</div>
+    <div class="rule-c"><h4>二元論（例如美國）</h4>警察可以自己發動<br>部分強制處分</div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>不可以。我國的<b>偵查主體是檢察官</b>，司法警察受檢察官指揮（<span class="s">§230</span>）。檢察官因告訴、告發、自首或其他情事知有犯罪嫌疑，應即開始偵查（<span class="s">§228 I</span>）。每位檢察官都代表國家，追訴標準要一致，這是<b>檢察一體</b>。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>「沒有人提出告訴，檢察官就不能偵查」是錯的，<b>其他情事</b>也可以。警察要聲請搜索票，也要先得到檢察官<b>許可</b>。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">伊谷01-筆記-02-偵查由誰決定檢警關係與檢察一體§228.md</span></div>
+</section>
+
+<!-- 3 -->
+<section class="card" id="c3">
+  <h2><span class="n">3</span>證據不足、情節輕微、先觀察一年，是三種不同的結果</h2>
+  <div class="scene">
+    <p>甲被告竊盜，但沒有證據。乙偷了一張衛生紙。丙第一次酒後騎車，態度良好，檢察官想先觀察他一年。</p>
+    <p class="q">三個人都不會被起訴，用的條文一樣嗎？</p>
+  </div>
+  <div class="tree"><ul><li><span>偵查終結</span><ul><li><span>起訴（§251）：有罪判決的高度可能</span></li><li class="hit"><span>不起訴：甲 §252 ⑩、乙 §253</span></li><li class="hit"><span>緩起訴：丙 §253-1，1～3 年</span></li></ul></li></ul></div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>不一樣。甲是<b>犯罪嫌疑不足</b>，檢察官<b>應</b>不起訴，沒有裁量（<span class="s">§252</span>）。乙是<b>微罪不舉</b>，檢察官<b>得</b>不起訴（<span class="s">§253</span>）。丙是<b>緩起訴</b>，期滿沒有被撤銷，原則上不得再起訴。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>最輕本刑<b>三年以上</b>的罪不能緩起訴。撤銷緩起訴時，期間內更犯的罪要是<b>故意</b>犯，過失不算（<span class="s">§253-3</span>；108 年第 19 題）。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">伊谷01-筆記-03-偵查終結的三種方式§251～§254.md</span></div>
+</section>
+
+<!-- 4 -->
+<section class="card" id="c4">
+  <h2><span class="n">4</span>查了半年沒有證據，檢察官可能先簽結</h2>
+  <div class="scene">
+    <p>甲被匿名檢舉收賄，查不到證據。檢察官如果做不起訴處分，確定後就很難再起訴。一年後，帳冊出現了。</p>
+    <p class="q">不起訴處分和簽結，之後的處理有什麼差別？</p>
+  </div>
+  <div class="vs">
+    <div><h4>不起訴處分確定</h4>再起訴要有<b>新事實、新證據</b><br>或特定再審原因</div>
+    <div class="rule-c"><h4>行政簽結</h4><b>沒有</b>這個限制<br>可以直接再偵查</div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>不起訴處分確定後，同一案件原則上<b>不得再行起訴</b>（<span class="s">§260</span>），這叫<b>實質確定力</b>。實務為了避開這個效力，發展出<b>行政簽結</b>：報請檢察長核可，案件先結束，但不是正式的處分。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>行政簽結在刑事訴訟法裡<b>沒有規定</b>。違反 <span class="s">§260 I</span> 再起訴，法院要諭知<b>不受理</b>。新證據包括偵查時<b>已經存在</b>、但來不及調查的證據。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">伊谷01-筆記-04-行政簽結與不起訴處分的效力§260.md</span></div>
+</section>
+
+<!-- 5 -->
+<section class="card" id="c5">
+  <h2><span class="n">5</span>再議被駁回，還可以請法院審查</h2>
+  <div class="scene">
+    <p>甲被乙打傷，檢察官不起訴乙。甲聲請再議，高檢署也駁回。甲說：「檢察機關自己查自己，我不相信。」</p>
+    <p class="q">甲接下來可以找誰？</p>
+  </div>
+  <div class="flow">
+    <div class="b">不起訴處分</div>
+    <div class="a lbl">10 日內</div>
+    <div class="b">再議</div>
+    <div class="a lbl">駁回</div>
+    <div class="br"></div>
+    <div class="b">10 日內委任律師</div>
+    <div class="a"></div>
+    <div class="b ok">聲請法院准許提起自訴</div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>可以找<b>法院</b>。再議由上級檢察署審查，是<b>內部救濟</b>（<span class="s">§256</span>）；聲請准許提起自訴由法院審查，是<b>外部救濟</b>（<span class="s">§258-1</span>），而且<b>要委任律師</b>。法院准許後，甲要在法院定的期間內提起自訴。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>不可以跳過聲請，直接提起自訴（113 年第 13 題）。再議狀要<b>經原檢察官</b>提出。法院<b>駁回</b>聲請時不得抗告；<b>准許</b>時，被告可以抗告。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">伊谷01-筆記-05-不服不起訴處分怎麼救濟§256、§258-1.md</span></div>
+</section>
+
+<!-- 6 -->
+<section class="card" id="c6">
+  <h2><span class="n">6</span>起訴書決定法院要審什麼</h2>
+  <div class="scene">
+    <p>檢察官起訴甲：「甲於 3 月 1 日，在便利商店偷了一瓶酒。」審判時，證人說甲在 2 月也偷過腳踏車。</p>
+    <p class="q">起訴書哪一個部分，決定法院要審理的範圍？</p>
+  </div>
+  <div class="flow">
+    <div class="b ok">犯罪事實<br>（審判範圍）</div>
+    <div class="a"></div>
+    <div class="b">證據清單</div>
+    <div class="a"></div>
+    <div class="b">論罪求刑<br>＋沒收</div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p><b>犯罪事實</b>。起訴書有三大部分：<b>犯罪事實、證據清單、論罪求刑</b>（<span class="s">§264 II</span>）。犯罪事實決定案件的單一性、同一性和審判範圍，也是被告防禦的對象。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p><b>具體求刑</b>（請求判幾年）不是必要的記載。要沒收<b>第三人</b>的財產，應該記載在起訴書並通知他；審理中才發現，檢察官還是可以聲請（<span class="s">§455-13</span>；114 年第 3 題）。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">伊谷01-筆記-06-起訴書的三大部分§264.md</span></div>
+</section>
+
+<!-- 7 -->
+<section class="card" id="c7">
+  <h2><span class="n">7</span>殺人案件起訴時，不能把卷宗送給法院</h2>
+  <div class="scene">
+    <p>甲被起訴竊盜，檢察官把起訴書、卷宗、證物全部送到法院。乙被起訴殺人，檢察官只送起訴書。</p>
+    <p class="q">為什麼兩件的做法不同？</p>
+  </div>
+  <div class="vs">
+    <div><h4>甲：卷證併送</h4>起訴書＋卷宗＋證物<br>刑訴 §264 III</div>
+    <div class="rule-c"><h4>乙：起訴狀一本主義</h4><b>只有</b>起訴書<br>國民法官法 §43</div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>乙的案件由<b>國民法官</b>參與審判。法官和國民法官如果先看過卷宗，可能在審判前就有想法，稱為<b>預斷</b>。所以檢察官<b>不得</b>把卷宗、證物一併送交法院，起訴書也不能寫會產生預斷的內容。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>「我國一律卷證併送」是錯的。另外，國民參與審判的案件<b>沒有起訴審查</b>。一般案件用來判決的物證要<b>提示</b>（<span class="s">§164</span>），筆錄要<b>宣讀或告以要旨</b>（<span class="s">§165</span>）。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">伊谷01-筆記-07-卷證併送與起訴狀一本主義§264、國民法官法§43.md</span></div>
+</section>
+
+<!-- 8 -->
+<section class="card" id="c8">
+  <h2><span class="n">8</span>證據明顯不夠，法院要先請檢察官補正</h2>
+  <div class="scene">
+    <p>起訴書寫「甲偷了一輛車」，但是卷裡只有一張停車場照片，看不出是誰開走車子。第一次審判期日還沒到。</p>
+    <p class="q">法院可以馬上駁回起訴嗎？</p>
+  </div>
+  <div class="flow">
+    <div class="b">證據顯然不足</div>
+    <div class="a lbl">裁定</div>
+    <div class="b">命檢察官補正</div>
+    <div class="a"></div>
+    <div class="b">逾期未補正</div>
+    <div class="a"></div>
+    <div class="b no">得裁定駁回起訴</div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>不可以。法院要先<b>裁定定期命補正</b>；檢察官沒有補，才<b>得</b>用裁定駁回起訴（<span class="s">§161 II</span>）。這是<b>起訴審查</b>，在<b>第一次審判期日前</b>，從形式上看事實和證據能不能對上。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>駁回起訴用<b>裁定</b>，不是判決。駁回確定後，要有新事實、新證據或特定再審原因才能再起訴；沒有的話，法院諭知<b>不受理</b>（<span class="s">§161 III、IV</span>）。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">伊谷01-筆記-08-起訴審查與駁回起訴§161.md</span></div>
+</section>
+
+<!-- 9 -->
+<section class="card" id="c9">
+  <h2><span class="n">9</span>案件通常用判決結束，只有兩種裁定例外</h2>
+  <div class="scene">
+    <p>甲的案件送到法院後，法院發現證據顯然不足，裁定駁回起訴。乙用自訴逼人還錢，法院裁定駁回自訴。</p>
+    <p class="q">這兩個案件都沒有「判決」，算結束了嗎？</p>
+  </div>
+  <div class="tree"><ul><li><span>訴訟繫屬怎麼消滅</span><ul><li><span>原則：判決（有罪、無罪、免訴、不受理、管轄錯誤）</span></li><li class="hit"><span>例外：裁定駁回起訴（§161 II）</span></li><li class="hit"><span>例外：裁定駁回自訴（§326 III）</span></li></ul></li></ul></div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>算。卷宗和證物送到法院時，案件<b>繫屬</b>於法院。原則上要用<b>判決</b>消滅繫屬，但法律對<b>駁回起訴</b>和<b>駁回自訴</b>設了例外，用裁定就可以。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>同一案件已經判決確定又起訴，是<b>免訴</b>（<span class="s">§302 第 1 款</span>）；同一案件在同一法院重複起訴，是<b>不受理</b>（<span class="s">§303 第 2 款</span>）。沒有管轄權要諭知<b>管轄錯誤</b>並移送。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">伊谷01-筆記-09-判決以外，兩種消滅訴訟繫屬的裁定§161、§326.md</span></div>
+</section>
+
+<!-- 10 -->
+<section class="card" id="c10">
+  <h2><span class="n">10</span>準備程序要先處理認罪、證據能力和證人</h2>
+  <div class="scene">
+    <p>甲第一次到法院。法官問：「你認罪嗎？」「這些證據你有什麼意見？」「要不要傳證人？」甲說警察打他，他才承認。</p>
+    <p class="q">受命法官聽完，可以當場裁定甲的自白沒有證據能力嗎？</p>
+  </div>
+  <div class="flow">
+    <div class="b">認罪與否</div>
+    <div class="a"></div>
+    <div class="b">證據能力的意見</div>
+    <div class="a"></div>
+    <div class="b">聲請調查證據</div>
+    <div class="a"></div>
+    <div class="b ok">進入審判期日</div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>不可以。受命法官可以<b>調查</b>自白是不是任意的，例如勘驗警詢錄音；但有沒有證據能力，由<b>合議庭</b>決定。準備程序的三個重點是<b>認罪與否、證據能力的意見、聲請調查證據</b>（<span class="s">§273</span>）。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>這是一試常考的題目：110 年第 18 題、113 年第 21 題、115 年第 18 題，都把「受命法官<b>裁定</b>證據能力」當成錯誤敘述。被告無正當理由不到庭，仍然可以對<b>到庭之人</b>進行。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">伊谷01-筆記-10-準備程序的三大重點§273.md</span></div>
+</section>
+
+<!-- 11 -->
+<section class="card" id="c11">
+  <h2><span class="n">11</span>認罪之後，有開庭的、有不開庭的</h2>
+  <div class="scene">
+    <p>甲、乙、丙都認罪。甲還要到庭，但不用交互詰問。乙沒有再開庭，直接收到判決。丙先和檢察官談好刑度。</p>
+    <p class="q">三個人各走哪一種程序？</p>
+  </div>
+  <div class="tree"><ul><li><span>前提：認罪</span><ul><li><span>甲：簡式審判（開庭，簡化證據調查）</span></li><li class="hit"><span>乙：簡易判決處刑（原則不開庭）</span></li><li><span>丙：協商程序（先談刑度）</span></li></ul></li></ul></div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>甲是<b>簡式審判</b>（<span class="s">§273-1</span>），不適用傳聞法則，也不走交互詰問。乙是<b>簡易判決處刑</b>（<span class="s">§449</span>），書面審理，刑度有限制。丙是<b>協商程序</b>（<span class="s">§455-2</span>），由檢察官聲請。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>簡<b>式</b>要開庭，簡<b>易</b>原則不開庭。協商<b>不能</b>改犯罪事實或罪名（112 年第 21 題 A）。簡式審判可以由<b>一位法官</b>審判，不必合議（110 年第 20 題 D）。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">伊谷01-筆記-11-認罪之後的三種快速程序§273-1、§449、§455-2.md</span></div>
+</section>
+
+<!-- 12 -->
+<section class="card" id="c12">
+  <h2><span class="n">12</span>先調查證據，最後才問被告犯罪事實</h2>
+  <div class="scene">
+    <p>甲的審判期日。書記官朗讀案由後，審判長想先問甲：「你那天到底做了什麼？」辯護人說次序不對。</p>
+    <p class="q">辯護人說得對嗎？</p>
+  </div>
+  <div class="flow">
+    <div class="b">朗讀案由</div>
+    <div class="a"></div>
+    <div class="b">起訴要旨</div>
+    <div class="a"></div>
+    <div class="b">告知權利</div>
+    <div class="br"></div>
+    <div class="b ok">調查證據</div>
+    <div class="a lbl">最後</div>
+    <div class="b">訊問被告</div>
+    <div class="br"></div>
+    <div class="b">辯論</div>
+    <div class="a"></div>
+    <div class="b">最後陳述</div>
+    <div class="a"></div>
+    <div class="b">宣判</div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>對。就被訴事實訊問被告，應該在調查證據的<b>最後</b>（<span class="s">§288 III</span>）。辯論的次序是<b>檢察官 → 被告 → 辯護人</b>（<span class="s">§289 I</span>）。老師說明，實務常讓辯護人先說，避免被告說出對自己不利的內容。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>選擇題問次序，要依<b>條文</b>作答。沒有讓被告做<b>最後陳述</b>，判決當然違背法令（<span class="s">§379 第 11 款</span>）。辯論終結後還要調查證據，要先<b>再開辯論</b>。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">伊谷01-筆記-12-審判期日的進行順序§285～§291.md</span></div>
+</section>
+
+<!-- 13 -->
+<section class="card" id="c13">
+  <h2><span class="n">13</span>最高法院不重新認定事實</h2>
+  <div class="scene">
+    <p>乙被判殺人罪十二年。乙上訴最高法院，只寫一句：「我沒有殺人，法官看錯了。」</p>
+    <p class="q">這樣寫，上訴合法嗎？</p>
+  </div>
+  <div class="flow">
+    <div class="b">是 §376 的罪嗎</div>
+    <div class="a lbl">不是</div>
+    <div class="b">有指出違背法令嗎</div>
+    <div class="a lbl">有</div>
+    <div class="b ok">第三審審查</div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>不合法。第二審是<b>覆審</b>，事實和法律重新審理；第三審是<b>法律審</b>，要具體指出第二審判決<b>違背法令</b>（<span class="s">§377</span>）。第三審以第二審認定的事實為判決基礎（<span class="s">§394</span>）。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>普通竊盜、普通詐欺等罪，第二審判決後原則上<b>不得</b>上訴第三審（<span class="s">§376</span>）。例外：第一審<b>無罪</b>、第二審改判<b>有罪</b>，可以上訴。加重詐欺不在 <span class="s">§376</span> 的清單裡。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">伊谷01-筆記-13-第二審覆審與第三審法律審§364、§376、§377.md</span></div>
+</section>
+
+<!-- 14 -->
+<section class="card" id="c14">
+  <h2><span class="n">14</span>程序有瑕疵，還要看有沒有影響判決</h2>
+  <div class="scene">
+    <p>甲的判決有兩個問題：傳票只提前五天送達，但甲到庭沒有異議；另外，法律規定要有辯護人，辯護人卻沒有到庭。</p>
+    <p class="q">哪一個問題可以上訴第三審？</p>
+  </div>
+  <div class="vs">
+    <div><h4>傳票太晚送達</h4>§380：顯然於判決<b>無影響</b><br>→ 不得上訴</div>
+    <div class="rule-c"><h4>辯護人沒有到庭</h4>§379 ⑦：<b>當然</b>違背法令<br>→ 得上訴</div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>第二個。判決違背法令分成：適用法則錯誤（<span class="s">§378</span>）、訴訟程序違背法令（<span class="s">§380</span>）、<b>當然違背法令</b>（<span class="s">§379</span>，14 款）。前面的 <span class="s">§380</span> 要看有沒有影響判決，<span class="s">§379</span> <b>不必</b>再看。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>判決後刑罰才<b>廢止</b>，原判決沒有錯，還是可以上訴（<span class="s">§381</span>）。<span class="s">§379 第 10 款</span> 的「應調查之證據」，限於認定事實、適用法律的<b>基礎</b>（<span class="s">釋字 238</span>）。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">伊谷01-筆記-14-第三審的上訴理由§378～§381.md</span></div>
+</section>
+
+<!-- 15 -->
+<section class="card" id="c15">
+  <h2><span class="n">15</span>傳票晚到，被告卻到庭辯論，不能再主張違法</h2>
+  <div class="scene">
+    <p>甲被起訴加重詐欺，11 月 1 日收到傳票，11 月 6 日開第一次審判庭。甲到庭參加辯論，沒有說時間不夠。判決後甲才主張違法。</p>
+    <p class="q">可以用這個理由上訴第三審嗎？</p>
+  </div>
+  <div class="fork">
+    <div class="cond">傳票晚到<br>怎麼到庭？</div>
+    <div class="out"><span class="tag">自願、無異議</span><div class="b no">於判決無影響<br>不得上訴</div></div>
+    <div class="out"><span class="tag">被提解到庭</span><div class="b ok">不能當成<br>自願放棄</div></div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>不可以。第一次審判期日的傳票，至遲應於<b>七日前</b>送達（<span class="s">§272</span>），法院確實違反規定。但甲自願到庭、沒有異議，準備的利益已經放棄，顯然於判決<b>無影響</b>（<span class="s">§380</span>）。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>普通竊盜等刑法 <span class="s">§61</span> 的案件是<b>五日</b>。只有<b>第一次</b>審判期日有這個限制；準備程序也準用（<span class="s">§273 III</span>）。被告在押，一樣要給就審期間。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">伊谷01-筆記-15-就審期間不足能不能上訴第三審§272、§380.md</span></div>
+</section>
+
+<!-- 16 -->
+<section class="card" id="c16">
+  <h2><span class="n">16</span>事實認錯用再審，法律用錯用非常上訴</h2>
+  <div class="scene">
+    <p>甲因殺人罪被判刑，上訴到最高法院才確定。後來證人承認說謊，被判偽證罪確定。</p>
+    <p class="q">甲要向最高法院聲請再審嗎？</p>
+  </div>
+  <div class="fork">
+    <div class="cond">判決確定後<br>錯在哪裡？</div>
+    <div class="out"><span class="tag">事實</span><div class="b ok">再審<br>向最後事實審</div></div>
+    <div class="out"><span class="tag">法律</span><div class="b ok">非常上訴<br>檢察總長提起</div></div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>不是，向<b>高等法院</b>聲請。再審處理<b>事實</b>認定錯誤，最後認定事實的是第二審（<span class="s">§426 III</span>）。如果案件在第一審就確定，要向<b>地方法院</b>聲請。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>被告<b>不能</b>自己提起非常上訴，只有<b>檢察總長</b>可以（<span class="s">§441</span>）。不得上訴第三審的案件，除了 <span class="s">§421</span>，也可以用 <span class="s">§420</span>。受判決人死亡，配偶等人也可以聲請再審（115 年第 25 題）。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">伊谷01-筆記-16-判決確定後的非常上訴與再審§420～§426、§441.md</span></div>
+</section>
+
+<!-- 17 -->
+<section class="card" id="c17">
+  <h2><span class="n">17</span>案件先進地檢署是發查，先進派出所是退案</h2>
+  <div class="scene">
+    <p>甲直接到地檢署提告，檢察官交給分局先調查。乙到派出所提告，分局送到地檢署後，檢察官覺得調查太少，又退回去。</p>
+    <p class="q">兩個都是「檢察官交給警察」，要怎麼分？</p>
+  </div>
+  <div class="vs">
+    <div><h4>甲：發查</h4>先進<b>地檢署</b><br>§228 II</div>
+    <div class="rule-c"><h4>乙：退案</h4>先進<b>警察機關</b><br>§231-1</div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>看案件<b>一開始</b>進到哪裡。發查是檢察官<b>限期命</b>警察調查（<span class="s">§228 II</span>）；退案是警察移送後，檢察官認為<b>調查未完備</b>，發回補足或交給其他警察（<span class="s">§231-1</span>）。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>考題出現這兩個制度，重點通常是<b>偵查主體一元論</b>：檢察官可以指揮警察，所以可以命令調查，也可以退回。退案時<b>不限</b>交回原來的警察機關。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">伊谷01-筆記-17-發查與退案§228、§231-1.md</span></div>
+</section>
+
+<!-- 18 -->
+<section class="card" id="c18">
+  <h2><span class="n">18</span>搜索票寫 7B，就不能搜 7C</h2>
+  <div class="scene">
+    <p>搜索票上只寫「7B 教室」。警察搜完 7B，又走進 7C 和 7D 搜索，並且扣押了一台電腦。搜索已經結束。</p>
+    <p class="q">被搜索的人現在還可以救濟嗎？</p>
+  </div>
+  <div class="fork">
+    <div class="cond">不服的是<br>誰的決定？</div>
+    <div class="out"><span class="tag">法院裁定</span><div class="b ok">抗告<br>§404</div></div>
+    <div class="out"><span class="tag">檢察官、<br>個別法官處分</span><div class="b ok">準抗告<br>§416</div></div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>可以。搜索票由<b>法官</b>簽發，要寫明<b>處所</b>（<span class="s">§128</span>），這是<b>令狀原則</b>：由法官先審查，保障人民的基本權。超出範圍的搜索違法，法院<b>不得</b>用「已經執行完了」當理由駁回救濟。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>準抗告的期間是<b>十日</b>（<span class="s">§416 III</span>）。拘票在偵查中由<b>檢察官</b>簽名，不是所有令狀都由法官簽發。法院駁回<b>調查證據</b>的聲請，不能抗告（104 年第 8 題 A）。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">伊谷01-筆記-18-令狀原則與違法搜索的救濟§128、§404、§416.md</span></div>
+</section>
+
+<!-- 19 -->
+<section class="card" id="c19">
+  <h2><span class="n">19</span>重罪嫌疑重大，也不能只因為重罪就羈押</h2>
+  <div class="scene">
+    <p>甲星期一晚上 8 點因為殺人罪嫌被逮捕。檢察官說：「殺人是重罪，所以要羈押。」</p>
+    <p class="q">檢察官的理由夠嗎？最晚什麼時候要聲請？</p>
+  </div>
+  <div class="flow">
+    <div class="b">犯罪嫌疑重大</div>
+    <div class="a lbl">＋</div>
+    <div class="b">羈押原因</div>
+    <div class="a lbl">＋</div>
+    <div class="b">必要性</div>
+    <div class="a"></div>
+    <div class="b ok">法官得羈押</div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>不夠。重罪還要有<b>相當理由</b>認為他會逃亡、滅證或串證（<span class="s">§101 I 第 3 款</span>、<span class="s">釋字 665</span>），而且有羈押的<b>必要</b>。最晚<b>星期二晚上 8 點</b>前，檢察官要向法院聲請（<span class="s">§93 II</span>）。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>檢察官<b>不能</b>自己羈押被告，只能聲請。法官一定要<b>訊問</b>被告，不能只看書面。有羈押原因、<b>沒有必要</b>時，可以命具保、責付、限制住居或限制出境（115 年第 4 題）。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">伊谷01-筆記-19-逮捕後的24小時與羈押要件憲法§8、§93、§101.md</span></div>
+</section>
+
+<!-- 20 -->
+<section class="card" id="c20">
+  <h2><span class="n">20</span>被逮捕的人，可以和辯護人單獨談一小時</h2>
+  <div class="scene">
+    <p>甲被帶到分局。乙是甲的辯護人，趕到分局說：「我要和甲單獨談話，請不要在旁邊聽。」警察說：「等我們問完再說。」</p>
+    <p class="q">警察可以拒絕嗎？</p>
+  </div>
+  <div class="vs">
+    <div><h4>偵查中受拘提、逮捕</h4>§34 II：<b>不得限制</b><br>一小時、一次</div>
+    <div class="rule-c"><h4>羈押中的被告</h4>§34 I：有滅證、串證<br>事證才可以限制</div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>不可以。急迫且有正當理由時，也只有<b>檢察官</b>可以暫緩，並要指定時間、場所（<span class="s">§34 III</span>）。甲還可以<b>隨時</b>選任辯護人（<span class="s">§27</span>）、保持<b>緘默</b>（<span class="s">§95</span>），或聲請<b>提審</b>，請法官審查逮捕是否合法。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>「起訴後才能選任辯護人」是錯的，民國 71 年就改了。提審可以由<b>本人或他人</b>聲請。逮捕合法，不代表一定可以羈押。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">伊谷01-筆記-20-偵查中被告的權利§27、§34、§95、提審法§1.md</span></div>
+</section>
+
+<!-- 21 -->
+<section class="card" id="c21">
+  <h2><span class="n">21</span>交保離開看守所，羈押原因還在</h2>
+  <div class="scene">
+    <p>甲因為可能逃亡被羈押。三個月後，法院讓甲繳 300 萬元保證金，離開看守所。</p>
+    <p class="q">甲是「撤銷羈押」還是「停止羈押」？</p>
+  </div>
+  <div class="fork">
+    <div class="cond">還有<br>羈押原因嗎？</div>
+    <div class="out"><span class="tag">沒有</span><div class="b ok">撤銷羈押<br>直接釋放</div></div>
+    <div class="out"><span class="tag">有，<br>但沒有必要</span><div class="b q">停止羈押<br>具保等</div></div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p><b>停止羈押</b>（<span class="s">§110</span>）。甲還是可能逃亡，只是保證金足以擔保他到庭。如果連原因都<b>消滅</b>，應該<b>撤銷羈押</b>（<span class="s">§107</span>），直接釋放，不需要保證金。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>懷孕五個月以上的被告，具保聲請停止羈押，<b>不得駁回</b>（<span class="s">§114</span>；111 年第 9 題 C）。起訴時被告還在押，法院會開庭決定要不要繼續，實務稱為<b>接押庭</b>；沒有在押就沒有這個庭。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">伊谷01-筆記-21-撤銷羈押、停止羈押與接押庭§107、§110.md</span></div>
+</section>
+
+<!-- 22 -->
+<section class="card" id="c22">
+  <h2><span class="n">22</span>要羈押我，至少要讓我知道證據是什麼</h2>
+  <div class="scene">
+    <p>檢察官聲請羈押甲。辯護人問有什麼證據，檢察官說：「偵查不公開。」辯護人說：「不知道證據，我要怎麼反駁？」</p>
+    <p class="q">法院應該讓辯護人看卷宗嗎？</p>
+  </div>
+  <div class="flow">
+    <div class="b">聲請羈押</div>
+    <div class="a lbl">原則</div>
+    <div class="b ok">辯護人可以閱卷</div>
+    <div class="br"></div>
+    <div class="b">有滅證、串證危險</div>
+    <div class="a lbl">禁止</div>
+    <div class="b no">不得作為<br>羈押依據</div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>原則上<b>應該</b>。<span class="s">釋字 737</span> 認為，羈押審查要讓被告和辯護人<b>獲知</b>理由和有關證據，才符合<b>正當法律程序</b>。立法者後來規定，辯護人可以<b>閱卷</b>（<span class="s">§33-1</span>）。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p><span class="s">釋字 737</span> 只要求「獲知」，<b>沒有</b>說一定要閱卷。沒有辯護人的被告，法院要用<b>適當方式</b>讓他知道（107 年第 15 題 B）。被<b>禁止</b>獲知的卷證，不能拿來決定羈押（<span class="s">§101 III</span>）。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">伊谷01-筆記-22-偵查中羈押程序的卷證獲知釋字737、§33-1.md</span></div>
+</section>
+
+<!-- 23 -->
+<section class="card" id="c23">
+  <h2><span class="n">23</span>被害人的家屬，可以對每一個證據表示意見</h2>
+  <div class="scene">
+    <p>甲的兒子被酒駕的人撞死。以前開庭時，甲只能坐在旁聽席，聽到證人說錯，也沒有機會開口。</p>
+    <p class="q">現在甲可以做什麼？</p>
+  </div>
+  <div class="flow">
+    <div class="b">起訴後聲請參與</div>
+    <div class="a"></div>
+    <div class="b ok">每個證據<br>表示意見</div>
+    <div class="a"></div>
+    <div class="b ok">科刑範圍<br>表示意見</div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>甲可以向法院聲請<b>訴訟參與</b>。<span class="s">§455-38</span> 列出可以參與的罪，因故意或<b>過失</b>致人於死、致重傷都包括。最重要的兩個權利是：<b>調查證據</b>時表示意見（<span class="s">§455-46</span>），和就<b>科刑範圍</b>表示意見（<span class="s">§455-47</span>）。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>不是所有犯罪都可以。聲請要在<b>起訴後</b>、<b>第二審言詞辯論終結前</b>。訴訟參與人<b>不是</b>當事人，追訴犯罪還是檢察官負責。<b>不是律師</b>的代理人不可以閱卷。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">伊谷01-筆記-23-被害人訴訟參與§455-38以下.md</span></div>
+</section>
+
+<!-- 24 -->
+<section class="card" id="c24">
+  <h2><span class="n">24</span>檢察官不能只來說一句「請依法判決」</h2>
+  <div class="scene">
+    <p>以前，一位檢察官負責一層樓的四、五個法庭，每間進去說一句話就離開，調查證據時人不在場。</p>
+    <p class="q">現在檢察官這樣做，判決會怎麼樣？</p>
+  </div>
+  <div class="flow">
+    <div class="b">檢察官沒有到庭陳述</div>
+    <div class="a"></div>
+    <div class="b">法院照樣審判</div>
+    <div class="a"></div>
+    <div class="b no">判決當然違背法令</div>
+  </div>
+  <details class="rule"><summary>規則</summary><div class="body">
+    <p>判決<b>當然違背法令</b>（<span class="s">§379 第 8 款</span>）。檢察官對被告的犯罪事實負<b>舉證責任</b>，要提出證據，還要<b>指出證明之方法</b>，說服法院（<span class="s">§161 I</span>）。所以要全程在法庭，這叫<b>實質蒞庭</b>。</p>
+  </div></details>
+  <details class="trap"><summary>陷阱</summary><div class="body">
+    <p>被告<b>不必</b>證明自己無罪，所以可以保持緘默。「檢察官沒有到庭，但對判決沒有影響，不能上訴」是錯的，第 379 條的情形<b>不必</b>再看有沒有影響。</p>
+  </div></details>
+  <div class="card-foot"><label><input type="checkbox">我懂了</label><span class="src">伊谷01-筆記-24-檢察官實質蒞庭與舉證責任§161、§379.md</span></div>
+</section>
+
+</main>
+<script src="../_eli5/app.js"></script>
+</body>
+</html>
