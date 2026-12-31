@@ -11,3 +11,4 @@ __pycache__/
 
 # 錄音補字幕的暫存音檔（辨識完即刪）
 _rec/
+_chrome-profile/
